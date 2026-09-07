@@ -1,0 +1,501 @@
+doctor_id,doctor_name,specialty,city,region,segment,experience_years,avg_monthly_patients
+D0001,Dr. Pillai B.,Orthopedic,Delhi,North,B,10,184
+D0002,Dr. Pillai D.,Cardiologist,Kolkata,East,B,34,107
+D0003,Dr. Bhat K.,General Physician,Patna,East,B,2,243
+D0004,Dr. Chopra B.,Neurologist,Pune,West,C,8,174
+D0005,Dr. Chopra B.,Pulmonologist,Ahmedabad,West,C,31,207
+D0006,Dr. Patel S.,Gastroenterologist,Nagpur,West,B,14,151
+D0007,Dr. Mehta N.,Psychiatrist,Hyderabad,South,C,8,469
+D0008,Dr. Saxena S.,General Physician,Pune,West,B,19,153
+D0009,Dr. Pillai D.,Orthopedic,Coimbatore,South,A,26,356
+D0010,Dr. Mehta B.,Neurologist,Mumbai,West,A,22,490
+D0011,Dr. Verma C.,Gastroenterologist,Coimbatore,South,B,33,485
+D0012,Dr. Shah M.,Neurologist,Pune,West,B,18,518
+D0013,Dr. Patel B.,Psychiatrist,Pune,West,A,33,173
+D0014,Dr. Chopra R.,Dermatologist,Chennai,South,B,6,474
+D0015,Dr. Pillai E.,Neurologist,Ranchi,East,B,2,197
+D0016,Dr. Banerjee C.,General Physician,Mumbai,West,A,2,349
+D0017,Dr. Iyer C.,Dermatologist,Jaipur,North,B,14,236
+D0018,Dr. Das A.,General Physician,Dehradun,North,A,25,394
+D0019,Dr. Pillai C.,Psychiatrist,Coimbatore,South,A,33,150
+D0020,Dr. Nair P.,Psychiatrist,Kochi,South,A,35,513
+D0021,Dr. Banerjee N.,General Physician,Hyderabad,South,C,25,528
+D0022,Dr. Sharma B.,Neurologist,Lucknow,North,B,16,305
+D0023,Dr. Banerjee D.,Cardiologist,Lucknow,North,A,23,152
+D0024,Dr. Mishra M.,Neurologist,Surat,West,A,32,328
+D0025,Dr. Verma V.,Cardiologist,Bangalore,South,B,29,500
+D0026,Dr. Nair D.,Cardiologist,Delhi,North,C,8,334
+D0027,Dr. Verma P.,General Physician,Patna,East,B,17,157
+D0028,Dr. Das C.,Pulmonologist,Delhi,North,B,2,175
+D0029,Dr. Chopra A.,General Physician,Guwahati,East,C,5,248
+D0030,Dr. Pillai S.,Gastroenterologist,Bhubaneswar,East,C,20,513
+D0031,Dr. Joshi A.,Oncologist,Patna,East,B,5,142
+D0032,Dr. Patel P.,General Physician,Dehradun,North,C,35,241
+D0033,Dr. Kumar R.,Cardiologist,Lucknow,North,A,17,493
+D0034,Dr. Mehta D.,Endocrinologist,Coimbatore,South,C,28,403
+D0035,Dr. Joshi B.,Neurologist,Pune,West,A,21,548
+D0036,Dr. Pillai D.,Pulmonologist,Chandigarh,North,B,8,155
+D0037,Dr. Rao C.,Psychiatrist,Pune,West,C,17,458
+D0038,Dr. Pillai E.,Orthopedic,Ranchi,East,C,35,88
+D0039,Dr. Rao R.,Neurologist,Lucknow,North,C,11,358
+D0040,Dr. Mishra E.,Neurologist,Hyderabad,South,C,18,597
+D0041,Dr. Joshi C.,Pulmonologist,Delhi,North,C,4,83
+D0042,Dr. Kumar B.,Orthopedic,Pune,West,B,29,89
+D0043,Dr. Singh A.,Cardiologist,Coimbatore,South,B,11,520
+D0044,Dr. Nair S.,Gastroenterologist,Ahmedabad,West,C,4,446
+D0045,Dr. Das C.,General Physician,Bangalore,South,B,28,238
+D0046,Dr. Das E.,Cardiologist,Kochi,South,C,23,501
+D0047,Dr. Nair N.,General Physician,Bangalore,South,A,32,307
+D0048,Dr. Nair M.,Dermatologist,Ahmedabad,West,C,16,104
+D0049,Dr. Banerjee M.,Gastroenterologist,Ahmedabad,West,C,19,439
+D0050,Dr. Patel B.,Cardiologist,Mumbai,West,C,13,351
+D0051,Dr. Chopra R.,Orthopedic,Bhubaneswar,East,B,34,198
+D0052,Dr. Iyer M.,Cardiologist,Hyderabad,South,B,35,281
+D0053,Dr. Banerjee E.,Pulmonologist,Jaipur,North,C,9,387
+D0054,Dr. Bhat S.,General Physician,Bhubaneswar,East,B,10,276
+D0055,Dr. Rao D.,Pulmonologist,Patna,East,B,2,391
+D0056,Dr. Nair P.,Pulmonologist,Ranchi,East,B,30,532
+D0057,Dr. Das S.,Pulmonologist,Patna,East,B,23,175
+D0058,Dr. Mishra R.,Dermatologist,Pune,West,A,4,330
+D0059,Dr. Mishra M.,General Physician,Chandigarh,North,C,14,473
+D0060,Dr. Das C.,Pulmonologist,Chennai,South,A,8,515
+D0061,Dr. Singh N.,Endocrinologist,Kolkata,East,C,9,547
+D0062,Dr. Pillai N.,Pulmonologist,Surat,West,C,34,516
+D0063,Dr. Das E.,General Physician,Kochi,South,C,19,576
+D0064,Dr. Pillai B.,Orthopedic,Kolkata,East,B,23,407
+D0065,Dr. Bhat M.,Neurologist,Chennai,South,C,15,145
+D0066,Dr. Shah V.,General Physician,Nagpur,West,A,28,478
+D0067,Dr. Chopra M.,General Physician,Dehradun,North,A,24,385
+D0068,Dr. Joshi S.,Neurologist,Kochi,South,B,3,478
+D0069,Dr. Shah R.,Dermatologist,Patna,East,C,3,483
+D0070,Dr. Patel E.,Pulmonologist,Delhi,North,A,31,266
+D0071,Dr. Bhat E.,Neurologist,Bhubaneswar,East,B,26,364
+D0072,Dr. Reddy S.,Cardiologist,Chandigarh,North,B,24,309
+D0073,Dr. Das C.,Psychiatrist,Delhi,North,A,3,236
+D0074,Dr. Gupta R.,Endocrinologist,Kolkata,East,B,18,457
+D0075,Dr. Shah S.,Psychiatrist,Lucknow,North,A,3,399
+D0076,Dr. Rao S.,Psychiatrist,Guwahati,East,A,17,184
+D0077,Dr. Reddy P.,Dermatologist,Dehradun,North,B,29,459
+D0078,Dr. Iyer S.,Dermatologist,Mumbai,West,C,8,523
+D0079,Dr. Verma M.,General Physician,Patna,East,C,19,575
+D0080,Dr. Verma D.,Gastroenterologist,Ahmedabad,West,C,7,365
+D0081,Dr. Joshi C.,Pulmonologist,Ranchi,East,B,3,586
+D0082,Dr. Pillai A.,General Physician,Patna,East,B,19,362
+D0083,Dr. Mishra N.,Neurologist,Bangalore,South,B,17,567
+D0084,Dr. Shah K.,General Physician,Delhi,North,B,17,393
+D0085,Dr. Verma E.,Endocrinologist,Ranchi,East,B,23,440
+D0086,Dr. Pillai V.,Neurologist,Ahmedabad,West,C,22,202
+D0087,Dr. Kumar D.,Neurologist,Chennai,South,B,35,369
+D0088,Dr. Patel A.,General Physician,Pune,West,B,10,360
+D0089,Dr. Shah E.,Pulmonologist,Pune,West,C,8,92
+D0090,Dr. Mishra B.,General Physician,Guwahati,East,A,5,338
+D0091,Dr. Singh R.,General Physician,Chandigarh,North,B,5,235
+D0092,Dr. Banerjee M.,Psychiatrist,Mumbai,West,A,28,311
+D0093,Dr. Shah R.,General Physician,Guwahati,East,B,29,392
+D0094,Dr. Mehta S.,Psychiatrist,Dehradun,North,A,15,296
+D0095,Dr. Bhat N.,Neurologist,Lucknow,North,B,12,82
+D0096,Dr. Reddy S.,Cardiologist,Bhubaneswar,East,B,20,544
+D0097,Dr. Kumar P.,Dermatologist,Hyderabad,South,C,14,515
+D0098,Dr. Gupta E.,Gastroenterologist,Chennai,South,C,6,141
+D0099,Dr. Banerjee P.,Oncologist,Surat,West,C,27,358
+D0100,Dr. Saxena E.,Cardiologist,Guwahati,East,A,29,410
+D0101,Dr. Shah A.,Neurologist,Delhi,North,C,3,355
+D0102,Dr. Shah M.,General Physician,Kochi,South,B,19,265
+D0103,Dr. Gupta K.,General Physician,Kolkata,East,B,22,187
+D0104,Dr. Reddy K.,General Physician,Guwahati,East,C,4,545
+D0105,Dr. Pillai N.,Cardiologist,Ahmedabad,West,C,34,81
+D0106,Dr. Patel D.,Oncologist,Kolkata,East,B,33,532
+D0107,Dr. Sharma S.,Oncologist,Nagpur,West,B,33,204
+D0108,Dr. Das B.,General Physician,Chennai,South,A,28,175
+D0109,Dr. Bhat N.,Pulmonologist,Kolkata,East,A,20,359
+D0110,Dr. Singh B.,General Physician,Patna,East,A,14,600
+D0111,Dr. Rao V.,General Physician,Surat,West,C,19,82
+D0112,Dr. Pillai N.,Endocrinologist,Nagpur,West,C,11,537
+D0113,Dr. Nair V.,Endocrinologist,Ahmedabad,West,B,31,409
+D0114,Dr. Joshi V.,General Physician,Coimbatore,South,C,28,124
+D0115,Dr. Patel C.,General Physician,Guwahati,East,C,11,587
+D0116,Dr. Sharma V.,Gastroenterologist,Mumbai,West,B,35,547
+D0117,Dr. Mehta K.,Gastroenterologist,Kochi,South,C,6,560
+D0118,Dr. Mishra P.,Gastroenterologist,Kolkata,East,C,26,404
+D0119,Dr. Reddy M.,Cardiologist,Dehradun,North,C,20,312
+D0120,Dr. Joshi A.,General Physician,Delhi,North,C,3,127
+D0121,Dr. Shah S.,General Physician,Ahmedabad,West,A,35,501
+D0122,Dr. Mishra R.,Oncologist,Chennai,South,C,26,326
+D0123,Dr. Verma E.,General Physician,Chennai,South,B,18,89
+D0124,Dr. Mehta N.,General Physician,Bangalore,South,B,21,514
+D0125,Dr. Chopra R.,Psychiatrist,Pune,West,C,8,322
+D0126,Dr. Mehta A.,General Physician,Nagpur,West,C,3,485
+D0127,Dr. Saxena K.,Orthopedic,Dehradun,North,C,20,315
+D0128,Dr. Patel E.,Pulmonologist,Chennai,South,C,10,179
+D0129,Dr. Joshi V.,Endocrinologist,Kolkata,East,C,7,382
+D0130,Dr. Mehta C.,Neurologist,Patna,East,C,25,593
+D0131,Dr. Verma B.,Psychiatrist,Surat,West,B,23,197
+D0132,Dr. Reddy M.,Gastroenterologist,Chennai,South,C,27,454
+D0133,Dr. Iyer B.,Endocrinologist,Jaipur,North,B,18,470
+D0134,Dr. Reddy S.,Cardiologist,Kochi,South,C,22,306
+D0135,Dr. Rao N.,Pulmonologist,Bhubaneswar,East,A,4,118
+D0136,Dr. Iyer S.,Neurologist,Delhi,North,B,26,544
+D0137,Dr. Mishra R.,Orthopedic,Ranchi,East,A,28,181
+D0138,Dr. Das K.,Cardiologist,Bhubaneswar,East,B,30,535
+D0139,Dr. Chopra E.,Endocrinologist,Jaipur,North,C,24,142
+D0140,Dr. Saxena A.,Psychiatrist,Bangalore,South,C,7,297
+D0141,Dr. Pillai D.,Neurologist,Jaipur,North,A,15,150
+D0142,Dr. Singh C.,General Physician,Chennai,South,A,2,363
+D0143,Dr. Iyer D.,Cardiologist,Pune,West,C,10,95
+D0144,Dr. Reddy N.,Oncologist,Mumbai,West,A,28,196
+D0145,Dr. Saxena A.,General Physician,Bhubaneswar,East,A,34,306
+D0146,Dr. Bhat S.,Pulmonologist,Surat,West,A,32,491
+D0147,Dr. Saxena C.,Orthopedic,Chandigarh,North,B,7,409
+D0148,Dr. Saxena P.,Neurologist,Lucknow,North,C,22,470
+D0149,Dr. Bhat N.,General Physician,Surat,West,B,9,300
+D0150,Dr. Joshi M.,General Physician,Kochi,South,B,28,177
+D0151,Dr. Reddy B.,General Physician,Ahmedabad,West,A,32,148
+D0152,Dr. Shah P.,Cardiologist,Chandigarh,North,C,10,141
+D0153,Dr. Rao R.,General Physician,Mumbai,West,C,29,132
+D0154,Dr. Das B.,Cardiologist,Ahmedabad,West,B,11,573
+D0155,Dr. Pillai R.,General Physician,Nagpur,West,C,16,519
+D0156,Dr. Gupta E.,Gastroenterologist,Dehradun,North,C,19,109
+D0157,Dr. Reddy C.,General Physician,Ahmedabad,West,A,11,490
+D0158,Dr. Joshi C.,Orthopedic,Delhi,North,B,28,544
+D0159,Dr. Singh C.,Orthopedic,Ahmedabad,West,C,7,133
+D0160,Dr. Bhat E.,Neurologist,Delhi,North,C,33,532
+D0161,Dr. Banerjee S.,Cardiologist,Coimbatore,South,B,20,578
+D0162,Dr. Nair E.,Neurologist,Mumbai,West,C,5,87
+D0163,Dr. Mishra V.,Orthopedic,Chennai,South,B,9,87
+D0164,Dr. Pillai S.,Oncologist,Patna,East,B,16,592
+D0165,Dr. Verma B.,General Physician,Mumbai,West,C,29,99
+D0166,Dr. Kumar M.,General Physician,Nagpur,West,B,28,376
+D0167,Dr. Reddy M.,Oncologist,Jaipur,North,C,31,450
+D0168,Dr. Rao V.,General Physician,Lucknow,North,B,7,485
+D0169,Dr. Banerjee P.,General Physician,Pune,West,A,34,196
+D0170,Dr. Kumar C.,General Physician,Hyderabad,South,C,11,321
+D0171,Dr. Mishra N.,Oncologist,Pune,West,A,6,261
+D0172,Dr. Singh N.,Pulmonologist,Ranchi,East,C,22,403
+D0173,Dr. Iyer P.,General Physician,Chandigarh,North,B,19,137
+D0174,Dr. Reddy S.,General Physician,Jaipur,North,A,25,373
+D0175,Dr. Shah S.,Endocrinologist,Dehradun,North,B,4,540
+D0176,Dr. Kumar K.,Pulmonologist,Hyderabad,South,B,5,541
+D0177,Dr. Banerjee P.,Pulmonologist,Dehradun,North,A,30,529
+D0178,Dr. Saxena A.,General Physician,Hyderabad,South,B,28,426
+D0179,Dr. Mehta V.,General Physician,Mumbai,West,B,26,370
+D0180,Dr. Chopra C.,Cardiologist,Hyderabad,South,C,24,397
+D0181,Dr. Banerjee B.,Endocrinologist,Jaipur,North,C,23,210
+D0182,Dr. Joshi N.,General Physician,Ranchi,East,B,13,299
+D0183,Dr. Banerjee P.,Psychiatrist,Chennai,South,A,20,183
+D0184,Dr. Gupta C.,Gastroenterologist,Jaipur,North,C,26,237
+D0185,Dr. Saxena E.,Cardiologist,Kochi,South,B,17,534
+D0186,Dr. Iyer S.,Endocrinologist,Patna,East,B,32,278
+D0187,Dr. Gupta D.,Orthopedic,Guwahati,East,C,34,508
+D0188,Dr. Banerjee B.,Cardiologist,Hyderabad,South,B,25,185
+D0189,Dr. Bhat B.,Orthopedic,Mumbai,West,B,34,230
+D0190,Dr. Chopra P.,Gastroenterologist,Kochi,South,C,28,134
+D0191,Dr. Joshi B.,General Physician,Pune,West,A,16,108
+D0192,Dr. Mishra N.,Oncologist,Pune,West,B,32,222
+D0193,Dr. Kumar E.,Cardiologist,Delhi,North,B,11,513
+D0194,Dr. Kumar N.,Oncologist,Hyderabad,South,B,31,144
+D0195,Dr. Sharma R.,Endocrinologist,Dehradun,North,C,20,519
+D0196,Dr. Reddy P.,Endocrinologist,Pune,West,A,7,449
+D0197,Dr. Mehta V.,Gastroenterologist,Chandigarh,North,A,26,462
+D0198,Dr. Singh A.,Dermatologist,Jaipur,North,B,8,420
+D0199,Dr. Gupta C.,General Physician,Nagpur,West,C,31,570
+D0200,Dr. Joshi E.,Cardiologist,Chandigarh,North,B,14,122
+D0201,Dr. Iyer A.,General Physician,Ranchi,East,A,14,372
+D0202,Dr. Chopra K.,Oncologist,Ahmedabad,West,B,27,530
+D0203,Dr. Reddy V.,Orthopedic,Kochi,South,B,35,353
+D0204,Dr. Joshi B.,General Physician,Kolkata,East,C,13,380
+D0205,Dr. Verma K.,Pulmonologist,Jaipur,North,B,29,250
+D0206,Dr. Patel B.,Orthopedic,Kolkata,East,C,29,361
+D0207,Dr. Singh R.,General Physician,Bhubaneswar,East,C,12,111
+D0208,Dr. Chopra R.,Oncologist,Kolkata,East,B,25,450
+D0209,Dr. Verma B.,Oncologist,Dehradun,North,B,25,460
+D0210,Dr. Kumar A.,General Physician,Coimbatore,South,B,19,335
+D0211,Dr. Mehta V.,General Physician,Kochi,South,C,9,348
+D0212,Dr. Kumar C.,Psychiatrist,Patna,East,B,33,284
+D0213,Dr. Iyer V.,Oncologist,Chandigarh,North,C,7,407
+D0214,Dr. Iyer P.,Endocrinologist,Dehradun,North,C,12,258
+D0215,Dr. Sharma K.,Psychiatrist,Bangalore,South,C,17,585
+D0216,Dr. Rao M.,Dermatologist,Surat,West,B,7,147
+D0217,Dr. Joshi S.,General Physician,Ranchi,East,B,6,208
+D0218,Dr. Singh M.,General Physician,Chandigarh,North,B,10,266
+D0219,Dr. Das K.,General Physician,Delhi,North,B,12,410
+D0220,Dr. Rao R.,Neurologist,Mumbai,West,C,19,208
+D0221,Dr. Saxena V.,Pulmonologist,Dehradun,North,B,11,255
+D0222,Dr. Shah E.,Cardiologist,Nagpur,West,C,7,126
+D0223,Dr. Rao N.,General Physician,Coimbatore,South,C,33,376
+D0224,Dr. Verma M.,General Physician,Kochi,South,A,5,241
+D0225,Dr. Iyer M.,Neurologist,Guwahati,East,C,22,406
+D0226,Dr. Kumar E.,General Physician,Hyderabad,South,A,17,557
+D0227,Dr. Das C.,Oncologist,Patna,East,A,26,508
+D0228,Dr. Banerjee N.,Orthopedic,Nagpur,West,A,12,590
+D0229,Dr. Verma D.,General Physician,Bhubaneswar,East,A,27,597
+D0230,Dr. Rao P.,General Physician,Coimbatore,South,A,33,561
+D0231,Dr. Iyer A.,General Physician,Delhi,North,C,25,492
+D0232,Dr. Chopra P.,Endocrinologist,Kolkata,East,A,20,155
+D0233,Dr. Kumar M.,Neurologist,Ranchi,East,C,9,211
+D0234,Dr. Saxena P.,Endocrinologist,Ahmedabad,West,B,11,283
+D0235,Dr. Banerjee N.,Cardiologist,Ranchi,East,A,23,565
+D0236,Dr. Chopra R.,Gastroenterologist,Coimbatore,South,A,22,246
+D0237,Dr. Mishra A.,General Physician,Nagpur,West,C,33,386
+D0238,Dr. Saxena N.,Orthopedic,Ahmedabad,West,C,21,107
+D0239,Dr. Banerjee S.,Endocrinologist,Nagpur,West,C,32,254
+D0240,Dr. Sharma N.,Dermatologist,Patna,East,B,9,275
+D0241,Dr. Saxena N.,Oncologist,Surat,West,C,28,593
+D0242,Dr. Joshi C.,General Physician,Lucknow,North,B,32,465
+D0243,Dr. Nair D.,General Physician,Ranchi,East,B,18,575
+D0244,Dr. Nair V.,General Physician,Nagpur,West,C,21,375
+D0245,Dr. Kumar R.,General Physician,Bhubaneswar,East,B,19,374
+D0246,Dr. Patel E.,Dermatologist,Guwahati,East,C,11,377
+D0247,Dr. Nair P.,Gastroenterologist,Jaipur,North,C,32,299
+D0248,Dr. Patel S.,Orthopedic,Nagpur,West,A,17,328
+D0249,Dr. Singh A.,Cardiologist,Chennai,South,B,32,182
+D0250,Dr. Nair E.,Pulmonologist,Kochi,South,C,32,568
+D0251,Dr. Pillai V.,Pulmonologist,Ahmedabad,West,C,7,317
+D0252,Dr. Mishra C.,General Physician,Lucknow,North,C,4,486
+D0253,Dr. Rao N.,Cardiologist,Mumbai,West,B,8,423
+D0254,Dr. Joshi C.,Gastroenterologist,Patna,East,B,14,195
+D0255,Dr. Shah S.,Orthopedic,Bhubaneswar,East,A,23,382
+D0256,Dr. Banerjee K.,Pulmonologist,Chennai,South,C,27,517
+D0257,Dr. Joshi D.,Pulmonologist,Chandigarh,North,A,10,568
+D0258,Dr. Rao R.,General Physician,Jaipur,North,B,19,417
+D0259,Dr. Verma E.,Pulmonologist,Jaipur,North,C,5,201
+D0260,Dr. Rao K.,Orthopedic,Kochi,South,C,21,200
+D0261,Dr. Bhat V.,Psychiatrist,Chennai,South,B,31,462
+D0262,Dr. Banerjee N.,Dermatologist,Ranchi,East,C,17,163
+D0263,Dr. Shah P.,Gastroenterologist,Mumbai,West,A,34,287
+D0264,Dr. Shah N.,General Physician,Chennai,South,B,9,290
+D0265,Dr. Verma R.,General Physician,Dehradun,North,A,10,505
+D0266,Dr. Mehta A.,General Physician,Dehradun,North,C,3,485
+D0267,Dr. Reddy N.,Cardiologist,Coimbatore,South,B,6,141
+D0268,Dr. Chopra N.,General Physician,Jaipur,North,C,28,463
+D0269,Dr. Kumar C.,Cardiologist,Guwahati,East,C,10,436
+D0270,Dr. Rao N.,Oncologist,Ranchi,East,C,2,103
+D0271,Dr. Singh E.,General Physician,Ranchi,East,B,31,434
+D0272,Dr. Nair B.,Cardiologist,Bangalore,South,C,3,326
+D0273,Dr. Patel M.,Cardiologist,Dehradun,North,B,5,330
+D0274,Dr. Banerjee E.,Endocrinologist,Patna,East,C,5,223
+D0275,Dr. Rao C.,General Physician,Coimbatore,South,B,22,322
+D0276,Dr. Pillai N.,General Physician,Kochi,South,A,13,517
+D0277,Dr. Bhat M.,Psychiatrist,Jaipur,North,C,35,406
+D0278,Dr. Das E.,General Physician,Hyderabad,South,C,32,326
+D0279,Dr. Chopra D.,Gastroenterologist,Kochi,South,B,28,217
+D0280,Dr. Reddy P.,General Physician,Pune,West,A,30,459
+D0281,Dr. Nair R.,Neurologist,Bangalore,South,C,4,154
+D0282,Dr. Nair D.,Neurologist,Kochi,South,C,21,95
+D0283,Dr. Das P.,Gastroenterologist,Chandigarh,North,C,15,486
+D0284,Dr. Mehta K.,General Physician,Ahmedabad,West,B,24,395
+D0285,Dr. Nair K.,Cardiologist,Guwahati,East,C,32,407
+D0286,Dr. Mehta P.,Cardiologist,Surat,West,C,11,96
+D0287,Dr. Mishra P.,Oncologist,Bhubaneswar,East,B,26,331
+D0288,Dr. Gupta V.,Orthopedic,Ahmedabad,West,B,33,551
+D0289,Dr. Banerjee A.,Oncologist,Pune,West,B,13,140
+D0290,Dr. Singh A.,Orthopedic,Delhi,North,B,16,149
+D0291,Dr. Sharma A.,General Physician,Coimbatore,South,A,32,579
+D0292,Dr. Banerjee V.,Cardiologist,Kolkata,East,C,20,97
+D0293,Dr. Nair R.,Cardiologist,Patna,East,A,11,326
+D0294,Dr. Verma R.,Neurologist,Ahmedabad,West,B,25,495
+D0295,Dr. Reddy M.,General Physician,Chennai,South,C,7,112
+D0296,Dr. Reddy N.,Endocrinologist,Guwahati,East,A,2,255
+D0297,Dr. Das D.,Endocrinologist,Bhubaneswar,East,C,8,123
+D0298,Dr. Gupta K.,Cardiologist,Bhubaneswar,East,A,19,113
+D0299,Dr. Rao C.,Endocrinologist,Lucknow,North,C,27,158
+D0300,Dr. Singh V.,Dermatologist,Coimbatore,South,B,23,473
+D0301,Dr. Das B.,Orthopedic,Dehradun,North,B,8,527
+D0302,Dr. Sharma S.,Orthopedic,Nagpur,West,C,27,414
+D0303,Dr. Gupta S.,General Physician,Surat,West,B,26,522
+D0304,Dr. Reddy E.,Dermatologist,Kolkata,East,B,17,155
+D0305,Dr. Iyer B.,Orthopedic,Kochi,South,C,26,404
+D0306,Dr. Singh B.,Psychiatrist,Delhi,North,B,19,184
+D0307,Dr. Sharma B.,General Physician,Kochi,South,B,28,185
+D0308,Dr. Sharma E.,Cardiologist,Nagpur,West,B,22,474
+D0309,Dr. Chopra C.,Dermatologist,Guwahati,East,C,17,253
+D0310,Dr. Bhat E.,General Physician,Hyderabad,South,B,6,251
+D0311,Dr. Mishra R.,General Physician,Bhubaneswar,East,A,18,332
+D0312,Dr. Saxena M.,Cardiologist,Kochi,South,B,27,420
+D0313,Dr. Joshi R.,General Physician,Surat,West,C,10,387
+D0314,Dr. Mishra R.,General Physician,Kochi,South,C,22,378
+D0315,Dr. Kumar R.,General Physician,Hyderabad,South,C,27,453
+D0316,Dr. Nair N.,Psychiatrist,Coimbatore,South,A,3,552
+D0317,Dr. Singh S.,Dermatologist,Mumbai,West,C,28,591
+D0318,Dr. Reddy N.,Neurologist,Pune,West,A,29,466
+D0319,Dr. Iyer V.,General Physician,Ranchi,East,B,28,117
+D0320,Dr. Saxena A.,Orthopedic,Delhi,North,C,24,250
+D0321,Dr. Mehta D.,Psychiatrist,Bhubaneswar,East,B,2,180
+D0322,Dr. Iyer A.,General Physician,Kochi,South,B,34,234
+D0323,Dr. Singh K.,General Physician,Kolkata,East,C,7,198
+D0324,Dr. Mishra B.,General Physician,Ahmedabad,West,B,32,436
+D0325,Dr. Joshi S.,General Physician,Guwahati,East,B,9,103
+D0326,Dr. Pillai C.,Gastroenterologist,Lucknow,North,C,35,258
+D0327,Dr. Gupta S.,General Physician,Nagpur,West,B,27,268
+D0328,Dr. Shah M.,Cardiologist,Guwahati,East,C,14,540
+D0329,Dr. Pillai C.,Orthopedic,Kolkata,East,B,6,184
+D0330,Dr. Saxena M.,Oncologist,Ahmedabad,West,A,33,400
+D0331,Dr. Rao R.,Cardiologist,Ranchi,East,B,31,256
+D0332,Dr. Iyer V.,General Physician,Lucknow,North,B,9,267
+D0333,Dr. Gupta N.,General Physician,Coimbatore,South,B,26,513
+D0334,Dr. Verma R.,Oncologist,Coimbatore,South,B,13,402
+D0335,Dr. Pillai P.,Psychiatrist,Jaipur,North,B,14,473
+D0336,Dr. Gupta B.,Orthopedic,Guwahati,East,B,30,580
+D0337,Dr. Verma R.,General Physician,Lucknow,North,B,20,252
+D0338,Dr. Pillai A.,General Physician,Ranchi,East,B,19,455
+D0339,Dr. Patel N.,Neurologist,Ranchi,East,B,17,384
+D0340,Dr. Nair V.,Gastroenterologist,Ahmedabad,West,A,9,322
+D0341,Dr. Nair A.,Pulmonologist,Nagpur,West,A,10,291
+D0342,Dr. Rao R.,General Physician,Nagpur,West,B,22,379
+D0343,Dr. Bhat A.,Psychiatrist,Nagpur,West,C,8,218
+D0344,Dr. Das S.,Orthopedic,Pune,West,A,11,409
+D0345,Dr. Verma B.,Oncologist,Guwahati,East,C,28,464
+D0346,Dr. Mishra K.,General Physician,Chandigarh,North,B,25,545
+D0347,Dr. Pillai M.,Orthopedic,Delhi,North,B,24,144
+D0348,Dr. Joshi P.,Dermatologist,Kochi,South,B,22,370
+D0349,Dr. Kumar S.,Gastroenterologist,Coimbatore,South,C,5,127
+D0350,Dr. Sharma M.,Oncologist,Kolkata,East,C,30,547
+D0351,Dr. Iyer E.,Gastroenterologist,Chennai,South,B,19,175
+D0352,Dr. Rao V.,Pulmonologist,Jaipur,North,C,5,485
+D0353,Dr. Mishra B.,Pulmonologist,Kochi,South,C,2,298
+D0354,Dr. Joshi B.,Neurologist,Coimbatore,South,C,2,88
+D0355,Dr. Kumar K.,General Physician,Patna,East,B,7,184
+D0356,Dr. Reddy P.,Oncologist,Ahmedabad,West,C,10,226
+D0357,Dr. Bhat R.,Pulmonologist,Dehradun,North,B,15,235
+D0358,Dr. Iyer M.,Cardiologist,Patna,East,A,9,473
+D0359,Dr. Sharma S.,Neurologist,Pune,West,C,17,371
+D0360,Dr. Patel D.,General Physician,Pune,West,B,27,382
+D0361,Dr. Iyer K.,Cardiologist,Guwahati,East,B,6,92
+D0362,Dr. Mishra B.,Gastroenterologist,Kochi,South,B,25,256
+D0363,Dr. Chopra P.,Cardiologist,Dehradun,North,B,4,141
+D0364,Dr. Pillai P.,Orthopedic,Nagpur,West,B,27,164
+D0365,Dr. Pillai K.,Cardiologist,Hyderabad,South,A,15,239
+D0366,Dr. Bhat V.,Pulmonologist,Ranchi,East,C,6,397
+D0367,Dr. Saxena R.,Neurologist,Bangalore,South,C,9,544
+D0368,Dr. Sharma V.,Pulmonologist,Jaipur,North,C,13,202
+D0369,Dr. Gupta K.,Oncologist,Bangalore,South,C,35,345
+D0370,Dr. Bhat E.,Orthopedic,Hyderabad,South,A,3,423
+D0371,Dr. Verma P.,Orthopedic,Jaipur,North,B,6,588
+D0372,Dr. Mehta B.,General Physician,Mumbai,West,B,25,241
+D0373,Dr. Patel N.,Orthopedic,Lucknow,North,A,2,330
+D0374,Dr. Das K.,Gastroenterologist,Surat,West,A,4,509
+D0375,Dr. Kumar P.,Gastroenterologist,Kochi,South,B,6,461
+D0376,Dr. Reddy N.,Neurologist,Lucknow,North,B,4,490
+D0377,Dr. Nair E.,General Physician,Ahmedabad,West,B,2,457
+D0378,Dr. Pillai D.,Neurologist,Nagpur,West,B,33,280
+D0379,Dr. Joshi A.,Psychiatrist,Bangalore,South,A,24,89
+D0380,Dr. Mishra A.,Cardiologist,Bhubaneswar,East,B,17,509
+D0381,Dr. Iyer N.,Cardiologist,Hyderabad,South,C,35,502
+D0382,Dr. Shah R.,Cardiologist,Dehradun,North,A,27,156
+D0383,Dr. Joshi M.,Pulmonologist,Chandigarh,North,A,20,347
+D0384,Dr. Shah B.,General Physician,Ahmedabad,West,B,14,219
+D0385,Dr. Pillai K.,Oncologist,Bangalore,South,B,28,203
+D0386,Dr. Gupta S.,General Physician,Kochi,South,B,9,172
+D0387,Dr. Reddy V.,Cardiologist,Nagpur,West,C,22,231
+D0388,Dr. Gupta A.,General Physician,Hyderabad,South,A,21,346
+D0389,Dr. Kumar C.,Endocrinologist,Guwahati,East,B,8,553
+D0390,Dr. Nair M.,Cardiologist,Delhi,North,C,16,213
+D0391,Dr. Reddy D.,Endocrinologist,Mumbai,West,B,6,102
+D0392,Dr. Patel N.,Cardiologist,Patna,East,C,23,205
+D0393,Dr. Sharma M.,Gastroenterologist,Lucknow,North,B,27,588
+D0394,Dr. Verma C.,General Physician,Patna,East,C,19,366
+D0395,Dr. Bhat P.,Pulmonologist,Dehradun,North,B,20,590
+D0396,Dr. Banerjee D.,Cardiologist,Kolkata,East,B,28,284
+D0397,Dr. Shah P.,Dermatologist,Chandigarh,North,B,33,432
+D0398,Dr. Mehta A.,Neurologist,Surat,West,A,16,110
+D0399,Dr. Kumar D.,General Physician,Ranchi,East,B,16,243
+D0400,Dr. Shah M.,Endocrinologist,Hyderabad,South,C,5,304
+D0401,Dr. Iyer R.,Oncologist,Pune,West,B,24,108
+D0402,Dr. Gupta N.,Psychiatrist,Coimbatore,South,C,33,396
+D0403,Dr. Sharma K.,Cardiologist,Delhi,North,C,3,569
+D0404,Dr. Sharma C.,General Physician,Chennai,South,A,22,140
+D0405,Dr. Chopra R.,Dermatologist,Bangalore,South,C,6,462
+D0406,Dr. Mishra S.,General Physician,Jaipur,North,A,12,527
+D0407,Dr. Shah C.,Orthopedic,Pune,West,B,24,308
+D0408,Dr. Shah M.,Orthopedic,Bhubaneswar,East,B,13,81
+D0409,Dr. Mishra C.,Pulmonologist,Lucknow,North,C,16,186
+D0410,Dr. Joshi N.,Neurologist,Mumbai,West,C,12,170
+D0411,Dr. Kumar V.,Neurologist,Jaipur,North,C,24,342
+D0412,Dr. Mishra M.,General Physician,Delhi,North,C,12,503
+D0413,Dr. Verma B.,General Physician,Nagpur,West,C,16,246
+D0414,Dr. Joshi C.,Cardiologist,Jaipur,North,B,8,155
+D0415,Dr. Saxena R.,Orthopedic,Patna,East,B,7,426
+D0416,Dr. Patel B.,General Physician,Kolkata,East,C,29,240
+D0417,Dr. Rao D.,Psychiatrist,Pune,West,B,18,368
+D0418,Dr. Patel K.,General Physician,Delhi,North,B,33,237
+D0419,Dr. Kumar A.,Cardiologist,Chandigarh,North,C,32,284
+D0420,Dr. Rao M.,Pulmonologist,Chennai,South,C,32,198
+D0421,Dr. Iyer M.,Gastroenterologist,Guwahati,East,B,26,269
+D0422,Dr. Das E.,General Physician,Pune,West,B,31,349
+D0423,Dr. Pillai M.,Orthopedic,Lucknow,North,C,7,432
+D0424,Dr. Pillai S.,Cardiologist,Coimbatore,South,B,35,508
+D0425,Dr. Patel P.,Gastroenterologist,Ranchi,East,B,7,484
+D0426,Dr. Nair C.,Psychiatrist,Bangalore,South,B,12,296
+D0427,Dr. Saxena E.,Cardiologist,Chandigarh,North,C,14,231
+D0428,Dr. Banerjee N.,Cardiologist,Mumbai,West,B,22,362
+D0429,Dr. Singh C.,Endocrinologist,Dehradun,North,C,9,504
+D0430,Dr. Bhat E.,Endocrinologist,Delhi,North,A,20,432
+D0431,Dr. Chopra C.,Endocrinologist,Guwahati,East,B,13,362
+D0432,Dr. Mishra E.,General Physician,Kolkata,East,C,17,130
+D0433,Dr. Mishra V.,General Physician,Mumbai,West,C,21,367
+D0434,Dr. Mehta V.,Oncologist,Lucknow,North,C,30,408
+D0435,Dr. Mishra P.,Pulmonologist,Ranchi,East,A,15,496
+D0436,Dr. Chopra C.,General Physician,Mumbai,West,A,21,598
+D0437,Dr. Patel N.,Oncologist,Lucknow,North,C,5,335
+D0438,Dr. Chopra S.,Orthopedic,Jaipur,North,B,31,597
+D0439,Dr. Mishra R.,Neurologist,Delhi,North,B,30,261
+D0440,Dr. Sharma M.,Oncologist,Ahmedabad,West,C,7,371
+D0441,Dr. Das S.,Gastroenterologist,Lucknow,North,C,15,306
+D0442,Dr. Singh S.,Pulmonologist,Hyderabad,South,B,2,565
+D0443,Dr. Bhat M.,Dermatologist,Coimbatore,South,B,21,361
+D0444,Dr. Shah B.,Neurologist,Surat,West,B,35,486
+D0445,Dr. Rao S.,Psychiatrist,Dehradun,North,C,25,369
+D0446,Dr. Mehta S.,Cardiologist,Chandigarh,North,C,22,363
+D0447,Dr. Joshi S.,Oncologist,Pune,West,C,5,493
+D0448,Dr. Chopra M.,Pulmonologist,Bangalore,South,C,18,508
+D0449,Dr. Das S.,Orthopedic,Dehradun,North,B,14,431
+D0450,Dr. Kumar N.,General Physician,Bhubaneswar,East,C,13,380
+D0451,Dr. Reddy D.,Orthopedic,Hyderabad,South,B,13,423
+D0452,Dr. Mehta R.,Orthopedic,Pune,West,B,23,460
+D0453,Dr. Nair P.,Gastroenterologist,Surat,West,B,6,563
+D0454,Dr. Nair K.,General Physician,Chandigarh,North,B,11,220
+D0455,Dr. Gupta B.,Gastroenterologist,Ranchi,East,C,11,403
+D0456,Dr. Verma E.,Pulmonologist,Bhubaneswar,East,A,5,84
+D0457,Dr. Saxena M.,Endocrinologist,Chennai,South,A,7,212
+D0458,Dr. Pillai D.,General Physician,Guwahati,East,B,2,118
+D0459,Dr. Sharma S.,Gastroenterologist,Mumbai,West,C,35,275
+D0460,Dr. Kumar M.,Neurologist,Lucknow,North,C,21,212
+D0461,Dr. Banerjee R.,Cardiologist,Pune,West,A,20,546
+D0462,Dr. Iyer D.,Gastroenterologist,Surat,West,C,23,581
+D0463,Dr. Sharma R.,Cardiologist,Kochi,South,B,10,296
+D0464,Dr. Mehta P.,General Physician,Bangalore,South,C,4,464
+D0465,Dr. Kumar M.,Psychiatrist,Dehradun,North,C,3,129
+D0466,Dr. Sharma E.,Oncologist,Guwahati,East,B,11,290
+D0467,Dr. Kumar P.,Pulmonologist,Kolkata,East,B,10,508
+D0468,Dr. Mehta P.,Cardiologist,Jaipur,North,A,14,284
+D0469,Dr. Nair V.,Orthopedic,Hyderabad,South,B,4,588
+D0470,Dr. Shah S.,Neurologist,Bhubaneswar,East,A,7,193
+D0471,Dr. Mehta S.,Psychiatrist,Patna,East,C,6,183
+D0472,Dr. Kumar C.,Psychiatrist,Kochi,South,B,31,131
+D0473,Dr. Kumar A.,General Physician,Jaipur,North,C,29,198
+D0474,Dr. Saxena E.,Pulmonologist,Lucknow,North,A,24,528
+D0475,Dr. Verma E.,Dermatologist,Jaipur,North,A,27,489
+D0476,Dr. Singh V.,Dermatologist,Guwahati,East,C,12,195
+D0477,Dr. Gupta R.,Cardiologist,Lucknow,North,C,32,528
+D0478,Dr. Mishra B.,Pulmonologist,Bhubaneswar,East,C,10,574
+D0479,Dr. Banerjee V.,Cardiologist,Guwahati,East,B,22,92
+D0480,Dr. Das N.,General Physician,Hyderabad,South,C,8,523
+D0481,Dr. Gupta P.,Oncologist,Surat,West,C,5,91
+D0482,Dr. Das K.,Gastroenterologist,Guwahati,East,A,33,408
+D0483,Dr. Das B.,General Physician,Mumbai,West,B,26,492
+D0484,Dr. Joshi B.,Dermatologist,Guwahati,East,B,33,537
+D0485,Dr. Saxena R.,Cardiologist,Kolkata,East,B,2,173
+D0486,Dr. Iyer A.,Endocrinologist,Nagpur,West,C,31,429
+D0487,Dr. Verma B.,General Physician,Kochi,South,C,32,452
+D0488,Dr. Kumar A.,Cardiologist,Lucknow,North,B,20,462
+D0489,Dr. Mehta R.,Oncologist,Kochi,South,C,28,189
+D0490,Dr. Nair V.,Oncologist,Chennai,South,C,15,548
+D0491,Dr. Verma S.,Orthopedic,Mumbai,West,A,9,541
+D0492,Dr. Banerjee C.,Cardiologist,Kochi,South,C,29,574
+D0493,Dr. Chopra M.,Cardiologist,Chennai,South,C,22,596
+D0494,Dr. Singh C.,General Physician,Hyderabad,South,B,20,543
+D0495,Dr. Pillai S.,Orthopedic,Ranchi,East,C,21,401
+D0496,Dr. Gupta P.,Neurologist,Chennai,South,C,24,215
+D0497,Dr. Bhat A.,Orthopedic,Mumbai,West,B,28,372
+D0498,Dr. Mehta C.,General Physician,Delhi,North,A,5,284
+D0499,Dr. Pillai A.,Oncologist,Ahmedabad,West,A,20,288
+D0500,Dr. Das P.,Cardiologist,Surat,West,C,16,478
