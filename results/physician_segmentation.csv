@@ -1,0 +1,501 @@
+doctor_id,recency,frequency,monetary,R_score,F_score,M_score,RFM_total,tier,doctor_name,specialty,region,city
+D0001,18,65,4510720,2,4,3,9,Gold,Dr. Pillai B.,Orthopedic,North,Delhi
+D0002,2,45,3725545,4,1,2,7,Gold,Dr. Pillai D.,Cardiologist,East,Kolkata
+D0003,6,61,5423200,3,4,3,10,Platinum,Dr. Bhat K.,General Physician,East,Patna
+D0004,0,41,1799215,4,1,1,6,Silver,Dr. Chopra B.,Neurologist,West,Pune
+D0005,7,46,3029800,3,2,2,7,Gold,Dr. Chopra B.,Pulmonologist,West,Ahmedabad
+D0006,32,37,4543465,1,1,3,5,Silver,Dr. Patel S.,Gastroenterologist,West,Nagpur
+D0007,0,65,2729655,4,4,2,10,Platinum,Dr. Mehta N.,Psychiatrist,South,Hyderabad
+D0008,5,48,4508295,3,2,3,8,Gold,Dr. Saxena S.,General Physician,West,Pune
+D0009,28,45,6097660,1,1,4,6,Silver,Dr. Pillai D.,Orthopedic,South,Coimbatore
+D0010,7,52,11021265,3,3,4,10,Platinum,Dr. Mehta B.,Neurologist,West,Mumbai
+D0011,23,49,6218765,1,2,4,7,Gold,Dr. Verma C.,Gastroenterologist,South,Coimbatore
+D0012,4,50,4396780,3,2,3,8,Gold,Dr. Shah M.,Neurologist,West,Pune
+D0013,0,49,7637290,4,2,4,10,Platinum,Dr. Patel B.,Psychiatrist,West,Pune
+D0014,6,57,6143645,3,4,4,11,Platinum,Dr. Chopra R.,Dermatologist,South,Chennai
+D0015,14,49,5272545,2,2,3,7,Gold,Dr. Pillai E.,Neurologist,East,Ranchi
+D0016,21,44,7730170,1,1,4,6,Silver,Dr. Banerjee C.,General Physician,West,Mumbai
+D0017,2,57,6100260,4,4,4,12,Platinum,Dr. Iyer C.,Dermatologist,North,Jaipur
+D0018,23,45,8288710,1,1,4,6,Silver,Dr. Das A.,General Physician,North,Dehradun
+D0019,4,47,7228750,3,2,4,9,Gold,Dr. Pillai C.,Psychiatrist,South,Coimbatore
+D0020,19,49,7289540,1,2,4,7,Gold,Dr. Nair P.,Psychiatrist,South,Kochi
+D0021,14,45,1532060,2,1,1,4,Silver,Dr. Banerjee N.,General Physician,South,Hyderabad
+D0022,17,41,3390880,2,1,2,5,Silver,Dr. Sharma B.,Neurologist,North,Lucknow
+D0023,7,52,6223795,3,3,4,10,Platinum,Dr. Banerjee D.,Cardiologist,North,Lucknow
+D0024,0,55,10776150,4,3,4,11,Platinum,Dr. Mishra M.,Neurologist,West,Surat
+D0025,5,62,4671110,3,4,3,10,Platinum,Dr. Verma V.,Cardiologist,South,Bangalore
+D0026,6,37,1608280,3,1,1,5,Silver,Dr. Nair D.,Cardiologist,North,Delhi
+D0027,2,57,4763290,4,4,3,11,Platinum,Dr. Verma P.,General Physician,East,Patna
+D0028,4,62,9533070,3,4,4,11,Platinum,Dr. Das C.,Pulmonologist,North,Delhi
+D0029,5,50,2048205,3,2,1,6,Silver,Dr. Chopra A.,General Physician,East,Guwahati
+D0030,5,59,3138330,3,4,2,9,Gold,Dr. Pillai S.,Gastroenterologist,East,Bhubaneswar
+D0031,4,57,13319730,3,4,4,11,Platinum,Dr. Joshi A.,Oncologist,East,Patna
+D0032,37,50,1639070,1,2,1,4,Silver,Dr. Patel P.,General Physician,North,Dehradun
+D0033,4,41,7608600,3,1,4,8,Gold,Dr. Kumar R.,Cardiologist,North,Lucknow
+D0034,34,60,2556820,1,4,2,7,Gold,Dr. Mehta D.,Endocrinologist,South,Coimbatore
+D0035,15,47,7101920,2,2,4,8,Gold,Dr. Joshi B.,Neurologist,West,Pune
+D0036,11,43,6344420,2,1,4,7,Gold,Dr. Pillai D.,Pulmonologist,North,Chandigarh
+D0037,13,34,1382300,2,1,1,4,Silver,Dr. Rao C.,Psychiatrist,West,Pune
+D0038,7,51,1734375,3,3,1,7,Gold,Dr. Pillai E.,Orthopedic,East,Ranchi
+D0039,7,38,1881395,3,1,1,5,Silver,Dr. Rao R.,Neurologist,North,Lucknow
+D0040,9,57,2572485,2,4,2,8,Gold,Dr. Mishra E.,Neurologist,South,Hyderabad
+D0041,36,48,2724545,1,2,2,5,Silver,Dr. Joshi C.,Pulmonologist,North,Delhi
+D0042,1,46,3675005,4,2,2,8,Gold,Dr. Kumar B.,Orthopedic,West,Pune
+D0043,0,48,3622120,4,2,2,8,Gold,Dr. Singh A.,Cardiologist,South,Coimbatore
+D0044,21,46,2392585,1,2,2,5,Silver,Dr. Nair S.,Gastroenterologist,West,Ahmedabad
+D0045,35,58,5411600,1,4,3,8,Gold,Dr. Das C.,General Physician,South,Bangalore
+D0046,0,50,1907785,4,2,1,7,Gold,Dr. Das E.,Cardiologist,South,Kochi
+D0047,7,61,10703940,3,4,4,11,Platinum,Dr. Nair N.,General Physician,South,Bangalore
+D0048,6,41,1963805,3,1,1,5,Silver,Dr. Nair M.,Dermatologist,West,Ahmedabad
+D0049,23,55,2691905,1,3,2,6,Silver,Dr. Banerjee M.,Gastroenterologist,West,Ahmedabad
+D0050,4,41,1507660,3,1,1,5,Silver,Dr. Patel B.,Cardiologist,West,Mumbai
+D0051,2,54,4068745,4,3,2,9,Gold,Dr. Chopra R.,Orthopedic,East,Bhubaneswar
+D0052,2,36,3399550,4,1,2,7,Gold,Dr. Iyer M.,Cardiologist,South,Hyderabad
+D0053,1,54,4015035,4,3,2,9,Gold,Dr. Banerjee E.,Pulmonologist,North,Jaipur
+D0054,13,35,2807290,2,1,2,5,Silver,Dr. Bhat S.,General Physician,East,Bhubaneswar
+D0055,14,46,5133345,2,2,3,7,Gold,Dr. Rao D.,Pulmonologist,East,Patna
+D0056,3,40,5118160,4,1,3,8,Gold,Dr. Nair P.,Pulmonologist,East,Ranchi
+D0057,21,40,5841150,1,1,3,5,Silver,Dr. Das S.,Pulmonologist,East,Patna
+D0058,16,46,9449480,2,2,4,8,Gold,Dr. Mishra R.,Dermatologist,West,Pune
+D0059,22,45,1938210,1,1,1,3,Bronze,Dr. Mishra M.,General Physician,North,Chandigarh
+D0060,8,50,14969805,3,2,4,9,Gold,Dr. Das C.,Pulmonologist,South,Chennai
+D0061,14,53,1814995,2,3,1,6,Silver,Dr. Singh N.,Endocrinologist,East,Kolkata
+D0062,2,43,2674605,4,1,2,7,Gold,Dr. Pillai N.,Pulmonologist,West,Surat
+D0063,15,40,1374080,2,1,1,4,Silver,Dr. Das E.,General Physician,South,Kochi
+D0064,48,51,3571530,1,3,2,6,Silver,Dr. Pillai B.,Orthopedic,East,Kolkata
+D0065,1,60,2366670,4,4,1,9,Gold,Dr. Bhat M.,Neurologist,South,Chennai
+D0066,4,41,5769810,3,1,3,7,Gold,Dr. Shah V.,General Physician,West,Nagpur
+D0067,7,55,8819530,3,3,4,10,Platinum,Dr. Chopra M.,General Physician,North,Dehradun
+D0068,14,63,4770035,2,4,3,9,Gold,Dr. Joshi S.,Neurologist,South,Kochi
+D0069,9,50,2992715,2,3,2,7,Gold,Dr. Shah R.,Dermatologist,East,Patna
+D0070,7,55,17948295,3,3,4,10,Platinum,Dr. Patel E.,Pulmonologist,North,Delhi
+D0071,16,56,5337210,2,4,3,9,Gold,Dr. Bhat E.,Neurologist,East,Bhubaneswar
+D0072,1,48,4615380,4,2,3,9,Gold,Dr. Reddy S.,Cardiologist,North,Chandigarh
+D0073,1,34,5845140,4,1,3,8,Gold,Dr. Das C.,Psychiatrist,North,Delhi
+D0074,5,57,4185820,3,4,3,10,Platinum,Dr. Gupta R.,Endocrinologist,East,Kolkata
+D0075,6,48,7083080,3,2,4,9,Gold,Dr. Shah S.,Psychiatrist,North,Lucknow
+D0076,6,57,9051120,3,4,4,11,Platinum,Dr. Rao S.,Psychiatrist,East,Guwahati
+D0077,14,47,4611985,2,2,3,7,Gold,Dr. Reddy P.,Dermatologist,North,Dehradun
+D0078,2,49,2359430,4,2,1,7,Gold,Dr. Iyer S.,Dermatologist,West,Mumbai
+D0079,31,58,1771270,1,4,1,6,Silver,Dr. Verma M.,General Physician,East,Patna
+D0080,11,53,2564070,2,3,2,7,Gold,Dr. Verma D.,Gastroenterologist,West,Ahmedabad
+D0081,1,56,8909435,4,4,4,12,Platinum,Dr. Joshi C.,Pulmonologist,East,Ranchi
+D0082,6,51,4000645,3,3,2,8,Gold,Dr. Pillai A.,General Physician,East,Patna
+D0083,9,48,4577650,2,2,3,7,Gold,Dr. Mishra N.,Neurologist,South,Bangalore
+D0084,6,53,4687140,3,3,3,9,Gold,Dr. Shah K.,General Physician,North,Delhi
+D0085,3,57,4667535,4,4,3,11,Platinum,Dr. Verma E.,Endocrinologist,East,Ranchi
+D0086,22,51,2522870,1,3,2,6,Silver,Dr. Pillai V.,Neurologist,West,Ahmedabad
+D0087,14,64,6738510,2,4,4,10,Platinum,Dr. Kumar D.,Neurologist,South,Chennai
+D0088,9,51,3655830,2,3,2,7,Gold,Dr. Patel A.,General Physician,West,Pune
+D0089,8,47,2490240,3,2,2,7,Gold,Dr. Shah E.,Pulmonologist,West,Pune
+D0090,12,49,7858010,2,2,4,8,Gold,Dr. Mishra B.,General Physician,East,Guwahati
+D0091,5,49,4114690,3,2,3,8,Gold,Dr. Singh R.,General Physician,North,Chandigarh
+D0092,3,43,7940175,4,1,4,9,Gold,Dr. Banerjee M.,Psychiatrist,West,Mumbai
+D0093,5,59,5645705,3,4,3,10,Platinum,Dr. Shah R.,General Physician,East,Guwahati
+D0094,21,45,7261240,1,1,4,6,Silver,Dr. Mehta S.,Psychiatrist,North,Dehradun
+D0095,2,44,2929610,4,1,2,7,Gold,Dr. Bhat N.,Neurologist,North,Lucknow
+D0096,23,64,4836130,1,4,3,8,Gold,Dr. Reddy S.,Cardiologist,East,Bhubaneswar
+D0097,12,48,2343095,2,2,1,5,Silver,Dr. Kumar P.,Dermatologist,South,Hyderabad
+D0098,7,56,3002200,3,4,2,9,Gold,Dr. Gupta E.,Gastroenterologist,South,Chennai
+D0099,19,42,4145720,1,1,3,5,Silver,Dr. Banerjee P.,Oncologist,West,Surat
+D0100,9,62,8724060,2,4,4,10,Platinum,Dr. Saxena E.,Cardiologist,East,Guwahati
+D0101,9,51,2390840,2,3,2,7,Gold,Dr. Shah A.,Neurologist,North,Delhi
+D0102,4,46,4107435,3,2,3,8,Gold,Dr. Shah M.,General Physician,South,Kochi
+D0103,25,53,4382630,1,3,3,7,Gold,Dr. Gupta K.,General Physician,East,Kolkata
+D0104,28,57,2317450,1,4,1,6,Silver,Dr. Reddy K.,General Physician,East,Guwahati
+D0105,38,40,1688120,1,1,1,3,Bronze,Dr. Pillai N.,Cardiologist,West,Ahmedabad
+D0106,8,51,9853995,3,3,4,10,Platinum,Dr. Patel D.,Oncologist,East,Kolkata
+D0107,8,48,10601625,3,2,4,9,Gold,Dr. Sharma S.,Oncologist,West,Nagpur
+D0108,43,41,7313605,1,1,4,6,Silver,Dr. Das B.,General Physician,South,Chennai
+D0109,17,40,9871580,2,1,4,7,Gold,Dr. Bhat N.,Pulmonologist,East,Kolkata
+D0110,3,43,5694755,4,1,3,8,Gold,Dr. Singh B.,General Physician,East,Patna
+D0111,24,56,2352705,1,4,1,6,Silver,Dr. Rao V.,General Physician,West,Surat
+D0112,26,65,2284585,1,4,1,6,Silver,Dr. Pillai N.,Endocrinologist,West,Nagpur
+D0113,9,55,4710335,2,3,3,8,Gold,Dr. Nair V.,Endocrinologist,West,Ahmedabad
+D0114,4,51,1622560,3,3,1,7,Gold,Dr. Joshi V.,General Physician,South,Coimbatore
+D0115,5,58,2213545,3,4,1,8,Gold,Dr. Patel C.,General Physician,East,Guwahati
+D0116,28,44,5013525,1,1,3,5,Silver,Dr. Sharma V.,Gastroenterologist,West,Mumbai
+D0117,2,57,3624415,4,4,2,10,Platinum,Dr. Mehta K.,Gastroenterologist,South,Kochi
+D0118,2,51,2561805,4,3,2,9,Gold,Dr. Mishra P.,Gastroenterologist,East,Kolkata
+D0119,11,38,1474875,2,1,1,4,Silver,Dr. Reddy M.,Cardiologist,North,Dehradun
+D0120,1,49,1649970,4,2,1,7,Gold,Dr. Joshi A.,General Physician,North,Delhi
+D0121,9,52,7124980,2,3,4,9,Gold,Dr. Shah S.,General Physician,West,Ahmedabad
+D0122,6,46,4594430,3,2,3,8,Gold,Dr. Mishra R.,Oncologist,South,Chennai
+D0123,1,54,3656350,4,3,2,9,Gold,Dr. Verma E.,General Physician,South,Chennai
+D0124,9,52,3957290,2,3,2,7,Gold,Dr. Mehta N.,General Physician,South,Bangalore
+D0125,3,50,2184450,4,3,1,8,Gold,Dr. Chopra R.,Psychiatrist,West,Pune
+D0126,8,58,2048210,3,4,1,8,Gold,Dr. Mehta A.,General Physician,West,Nagpur
+D0127,2,52,1740325,4,3,1,8,Gold,Dr. Saxena K.,Orthopedic,North,Dehradun
+D0128,19,41,2268280,1,1,1,3,Bronze,Dr. Patel E.,Pulmonologist,South,Chennai
+D0129,12,40,2015680,2,1,1,4,Silver,Dr. Joshi V.,Endocrinologist,East,Kolkata
+D0130,1,41,1692110,4,1,1,6,Silver,Dr. Mehta C.,Neurologist,East,Patna
+D0131,22,47,4966615,1,2,3,6,Silver,Dr. Verma B.,Psychiatrist,West,Surat
+D0132,15,56,3297035,2,4,2,8,Gold,Dr. Reddy M.,Gastroenterologist,South,Chennai
+D0133,7,51,4079270,3,3,3,9,Gold,Dr. Iyer B.,Endocrinologist,North,Jaipur
+D0134,6,61,2367225,3,4,1,8,Gold,Dr. Reddy S.,Cardiologist,South,Kochi
+D0135,17,66,19307440,2,4,4,10,Platinum,Dr. Rao N.,Pulmonologist,East,Bhubaneswar
+D0136,33,44,4075980,1,1,2,4,Silver,Dr. Iyer S.,Neurologist,North,Delhi
+D0137,7,48,7154460,3,2,4,9,Gold,Dr. Mishra R.,Orthopedic,East,Ranchi
+D0138,78,41,3522760,1,1,2,4,Silver,Dr. Das K.,Cardiologist,East,Bhubaneswar
+D0139,9,60,2141620,2,4,1,7,Gold,Dr. Chopra E.,Endocrinologist,North,Jaipur
+D0140,7,53,2283090,3,3,1,7,Gold,Dr. Saxena A.,Psychiatrist,South,Bangalore
+D0141,7,59,10885315,3,4,4,11,Platinum,Dr. Pillai D.,Neurologist,North,Jaipur
+D0142,24,58,8371625,1,4,4,9,Gold,Dr. Singh C.,General Physician,South,Chennai
+D0143,11,40,1668895,2,1,1,4,Silver,Dr. Iyer D.,Cardiologist,West,Pune
+D0144,3,64,26070930,4,4,4,12,Platinum,Dr. Reddy N.,Oncologist,West,Mumbai
+D0145,45,34,4735820,1,1,3,5,Silver,Dr. Saxena A.,General Physician,East,Bhubaneswar
+D0146,2,47,12804350,4,2,4,10,Platinum,Dr. Bhat S.,Pulmonologist,West,Surat
+D0147,5,59,4308970,3,4,3,10,Platinum,Dr. Saxena C.,Orthopedic,North,Chandigarh
+D0148,6,58,2127990,3,4,1,8,Gold,Dr. Saxena P.,Neurologist,North,Lucknow
+D0149,0,60,4844315,4,4,3,11,Platinum,Dr. Bhat N.,General Physician,West,Surat
+D0150,8,53,5433080,3,3,3,9,Gold,Dr. Joshi M.,General Physician,South,Kochi
+D0151,3,68,9330860,4,4,4,12,Platinum,Dr. Reddy B.,General Physician,West,Ahmedabad
+D0152,5,64,2111175,3,4,1,8,Gold,Dr. Shah P.,Cardiologist,North,Chandigarh
+D0153,12,45,2232765,2,1,1,4,Silver,Dr. Rao R.,General Physician,West,Mumbai
+D0154,3,46,4105840,4,2,3,9,Gold,Dr. Das B.,Cardiologist,West,Ahmedabad
+D0155,1,41,1418570,4,1,1,6,Silver,Dr. Pillai R.,General Physician,West,Nagpur
+D0156,18,62,3100850,2,4,2,8,Gold,Dr. Gupta E.,Gastroenterologist,North,Dehradun
+D0157,53,45,6226650,1,2,4,7,Gold,Dr. Reddy C.,General Physician,West,Ahmedabad
+D0158,13,56,4096700,2,4,3,9,Gold,Dr. Joshi C.,Orthopedic,North,Delhi
+D0159,37,51,1602490,1,3,1,5,Silver,Dr. Singh C.,Orthopedic,West,Ahmedabad
+D0160,3,59,2212395,4,4,1,9,Gold,Dr. Bhat E.,Neurologist,North,Delhi
+D0161,19,59,5203325,1,4,3,8,Gold,Dr. Banerjee S.,Cardiologist,South,Coimbatore
+D0162,36,51,2416100,1,3,2,6,Silver,Dr. Nair E.,Neurologist,West,Mumbai
+D0163,7,36,2299450,3,1,1,5,Silver,Dr. Mishra V.,Orthopedic,South,Chennai
+D0164,24,60,12850175,1,4,4,9,Gold,Dr. Pillai S.,Oncologist,East,Patna
+D0165,23,48,2232200,1,2,1,4,Silver,Dr. Verma B.,General Physician,West,Mumbai
+D0166,3,48,3707250,4,2,2,8,Gold,Dr. Kumar M.,General Physician,West,Nagpur
+D0167,13,49,5107630,2,2,3,7,Gold,Dr. Reddy M.,Oncologist,North,Jaipur
+D0168,5,50,4352640,3,3,3,9,Gold,Dr. Rao V.,General Physician,North,Lucknow
+D0169,1,60,7950830,4,4,4,12,Platinum,Dr. Banerjee P.,General Physician,West,Pune
+D0170,17,37,1454480,2,1,1,4,Silver,Dr. Kumar C.,General Physician,South,Hyderabad
+D0171,2,37,12392485,4,1,4,9,Gold,Dr. Mishra N.,Oncologist,West,Pune
+D0172,1,46,3597790,4,2,2,8,Gold,Dr. Singh N.,Pulmonologist,East,Ranchi
+D0173,6,60,4607730,3,4,3,10,Platinum,Dr. Iyer P.,General Physician,North,Chandigarh
+D0174,10,54,8015500,2,3,4,9,Gold,Dr. Reddy S.,General Physician,North,Jaipur
+D0175,1,66,6103435,4,4,4,12,Platinum,Dr. Shah S.,Endocrinologist,North,Dehradun
+D0176,20,54,8568330,1,3,4,8,Gold,Dr. Kumar K.,Pulmonologist,South,Hyderabad
+D0177,0,36,7076815,4,1,4,9,Gold,Dr. Banerjee P.,Pulmonologist,North,Dehradun
+D0178,0,49,5076275,4,2,3,9,Gold,Dr. Saxena A.,General Physician,South,Hyderabad
+D0179,6,51,3894770,3,3,2,8,Gold,Dr. Mehta V.,General Physician,West,Mumbai
+D0180,17,53,2172485,2,3,1,6,Silver,Dr. Chopra C.,Cardiologist,South,Hyderabad
+D0181,17,52,2415020,2,3,2,7,Gold,Dr. Banerjee B.,Endocrinologist,North,Jaipur
+D0182,2,49,4478800,4,2,3,9,Gold,Dr. Joshi N.,General Physician,East,Ranchi
+D0183,22,38,5443700,1,1,3,5,Silver,Dr. Banerjee P.,Psychiatrist,South,Chennai
+D0184,7,47,2902950,3,2,2,7,Gold,Dr. Gupta C.,Gastroenterologist,North,Jaipur
+D0185,2,45,3555260,4,2,2,8,Gold,Dr. Saxena E.,Cardiologist,South,Kochi
+D0186,16,58,4532790,2,4,3,9,Gold,Dr. Iyer S.,Endocrinologist,East,Patna
+D0187,6,59,1885865,3,4,1,8,Gold,Dr. Gupta D.,Orthopedic,East,Guwahati
+D0188,10,47,3725835,2,2,2,6,Silver,Dr. Banerjee B.,Cardiologist,South,Hyderabad
+D0189,43,52,4153030,1,3,3,7,Gold,Dr. Bhat B.,Orthopedic,West,Mumbai
+D0190,3,52,3133555,4,3,2,9,Gold,Dr. Chopra P.,Gastroenterologist,South,Kochi
+D0191,0,52,6448880,4,3,4,11,Platinum,Dr. Joshi B.,General Physician,West,Pune
+D0192,1,34,8184660,4,1,4,9,Gold,Dr. Mishra N.,Oncologist,West,Pune
+D0193,31,48,4165575,1,2,3,6,Silver,Dr. Kumar E.,Cardiologist,North,Delhi
+D0194,1,43,8875010,4,1,4,9,Gold,Dr. Kumar N.,Oncologist,South,Hyderabad
+D0195,7,64,2439880,3,4,2,9,Gold,Dr. Sharma R.,Endocrinologist,North,Dehradun
+D0196,43,38,5769020,1,1,3,5,Silver,Dr. Reddy P.,Endocrinologist,West,Pune
+D0197,44,42,7006130,1,1,4,6,Silver,Dr. Mehta V.,Gastroenterologist,North,Chandigarh
+D0198,4,46,3985670,3,2,2,7,Gold,Dr. Singh A.,Dermatologist,North,Jaipur
+D0199,21,39,1470630,1,1,1,3,Bronze,Dr. Gupta C.,General Physician,West,Nagpur
+D0200,1,57,5503800,4,4,3,11,Platinum,Dr. Joshi E.,Cardiologist,North,Chandigarh
+D0201,8,55,7723935,3,3,4,10,Platinum,Dr. Iyer A.,General Physician,East,Ranchi
+D0202,26,46,9445315,1,2,4,7,Gold,Dr. Chopra K.,Oncologist,West,Ahmedabad
+D0203,6,54,4077295,3,3,2,8,Gold,Dr. Reddy V.,Orthopedic,South,Kochi
+D0204,20,52,2313530,1,3,1,5,Silver,Dr. Joshi B.,General Physician,East,Kolkata
+D0205,0,59,9036585,4,4,4,12,Platinum,Dr. Verma K.,Pulmonologist,North,Jaipur
+D0206,4,50,1554205,3,3,1,7,Gold,Dr. Patel B.,Orthopedic,East,Kolkata
+D0207,3,50,1903515,4,3,1,8,Gold,Dr. Singh R.,General Physician,East,Bhubaneswar
+D0208,42,43,9009940,1,1,4,6,Silver,Dr. Chopra R.,Oncologist,East,Kolkata
+D0209,2,44,10230320,4,1,4,9,Gold,Dr. Verma B.,Oncologist,North,Dehradun
+D0210,11,45,3321640,2,2,2,6,Silver,Dr. Kumar A.,General Physician,South,Coimbatore
+D0211,4,49,2144395,3,2,1,6,Silver,Dr. Mehta V.,General Physician,South,Kochi
+D0212,16,41,3716820,2,1,2,5,Silver,Dr. Kumar C.,Psychiatrist,East,Patna
+D0213,22,53,5838625,1,3,3,7,Gold,Dr. Iyer V.,Oncologist,North,Chandigarh
+D0214,3,65,2371070,4,4,1,9,Gold,Dr. Iyer P.,Endocrinologist,North,Dehradun
+D0215,0,46,1926110,4,2,1,7,Gold,Dr. Sharma K.,Psychiatrist,South,Bangalore
+D0216,8,54,7053595,3,3,4,10,Platinum,Dr. Rao M.,Dermatologist,West,Surat
+D0217,0,66,5930420,4,4,4,12,Platinum,Dr. Joshi S.,General Physician,East,Ranchi
+D0218,14,53,3583650,2,3,2,7,Gold,Dr. Singh M.,General Physician,North,Chandigarh
+D0219,8,40,2967020,3,1,2,6,Silver,Dr. Das K.,General Physician,North,Delhi
+D0220,10,47,1798575,2,2,1,5,Silver,Dr. Rao R.,Neurologist,West,Mumbai
+D0221,6,46,5789500,3,2,3,8,Gold,Dr. Saxena V.,Pulmonologist,North,Dehradun
+D0222,2,45,1763020,4,2,1,7,Gold,Dr. Shah E.,Cardiologist,West,Nagpur
+D0223,44,55,2047570,1,3,1,5,Silver,Dr. Rao N.,General Physician,South,Coimbatore
+D0224,9,57,9359735,2,4,4,10,Platinum,Dr. Verma M.,General Physician,South,Kochi
+D0225,0,52,2345340,4,3,1,8,Gold,Dr. Iyer M.,Neurologist,East,Guwahati
+D0226,17,44,7296485,2,1,4,7,Gold,Dr. Kumar E.,General Physician,South,Hyderabad
+D0227,36,40,18988345,1,1,4,6,Silver,Dr. Das C.,Oncologist,East,Patna
+D0228,6,51,7426175,3,3,4,10,Platinum,Dr. Banerjee N.,Orthopedic,West,Nagpur
+D0229,5,56,8452345,3,4,4,11,Platinum,Dr. Verma D.,General Physician,East,Bhubaneswar
+D0230,4,53,7191440,3,3,4,10,Platinum,Dr. Rao P.,General Physician,South,Coimbatore
+D0231,35,55,2257080,1,3,1,5,Silver,Dr. Iyer A.,General Physician,North,Delhi
+D0232,29,44,6032760,1,1,4,6,Silver,Dr. Chopra P.,Endocrinologist,East,Kolkata
+D0233,8,56,2865660,3,4,2,9,Gold,Dr. Kumar M.,Neurologist,East,Ranchi
+D0234,5,54,4863105,3,3,3,9,Gold,Dr. Saxena P.,Endocrinologist,West,Ahmedabad
+D0235,7,47,7206680,3,2,4,9,Gold,Dr. Banerjee N.,Cardiologist,East,Ranchi
+D0236,1,60,10935670,4,4,4,12,Platinum,Dr. Chopra R.,Gastroenterologist,South,Coimbatore
+D0237,17,49,1608200,2,2,1,5,Silver,Dr. Mishra A.,General Physician,West,Nagpur
+D0238,19,36,1430830,1,1,1,3,Bronze,Dr. Saxena N.,Orthopedic,West,Ahmedabad
+D0239,15,48,1663340,2,2,1,5,Silver,Dr. Banerjee S.,Endocrinologist,West,Nagpur
+D0240,4,45,4948855,3,2,3,8,Gold,Dr. Sharma N.,Dermatologist,East,Patna
+D0241,0,58,5843345,4,4,3,11,Platinum,Dr. Saxena N.,Oncologist,West,Surat
+D0242,42,45,3255700,1,2,2,5,Silver,Dr. Joshi C.,General Physician,North,Lucknow
+D0243,21,52,4329890,1,3,3,7,Gold,Dr. Nair D.,General Physician,East,Ranchi
+D0244,11,47,1804525,2,2,1,5,Silver,Dr. Nair V.,General Physician,West,Nagpur
+D0245,11,56,4386070,2,4,3,9,Gold,Dr. Kumar R.,General Physician,East,Bhubaneswar
+D0246,33,72,4126180,1,4,3,8,Gold,Dr. Patel E.,Dermatologist,East,Guwahati
+D0247,1,54,2860560,4,3,2,9,Gold,Dr. Nair P.,Gastroenterologist,North,Jaipur
+D0248,23,42,6014385,1,1,4,6,Silver,Dr. Patel S.,Orthopedic,West,Nagpur
+D0249,9,73,7126595,2,4,4,10,Platinum,Dr. Singh A.,Cardiologist,South,Chennai
+D0250,3,49,3736780,4,2,2,8,Gold,Dr. Nair E.,Pulmonologist,South,Kochi
+D0251,3,50,3470600,4,3,2,9,Gold,Dr. Pillai V.,Pulmonologist,West,Ahmedabad
+D0252,14,67,2533890,2,4,2,8,Gold,Dr. Mishra C.,General Physician,North,Lucknow
+D0253,1,49,4435200,4,2,3,9,Gold,Dr. Rao N.,Cardiologist,West,Mumbai
+D0254,22,45,5735245,1,2,3,6,Silver,Dr. Joshi C.,Gastroenterologist,East,Patna
+D0255,4,52,6261390,3,3,4,10,Platinum,Dr. Shah S.,Orthopedic,East,Bhubaneswar
+D0256,6,51,3373355,3,3,2,8,Gold,Dr. Banerjee K.,Pulmonologist,South,Chennai
+D0257,1,55,15857140,4,3,4,11,Platinum,Dr. Joshi D.,Pulmonologist,North,Chandigarh
+D0258,0,63,5742265,4,4,3,11,Platinum,Dr. Rao R.,General Physician,North,Jaipur
+D0259,4,47,3061520,3,2,2,7,Gold,Dr. Verma E.,Pulmonologist,North,Jaipur
+D0260,16,43,1417915,2,1,1,4,Silver,Dr. Rao K.,Orthopedic,South,Kochi
+D0261,4,64,5915470,3,4,3,10,Platinum,Dr. Bhat V.,Psychiatrist,South,Chennai
+D0262,8,68,3000535,3,4,2,9,Gold,Dr. Banerjee N.,Dermatologist,East,Ranchi
+D0263,25,48,9455080,1,2,4,7,Gold,Dr. Shah P.,Gastroenterologist,West,Mumbai
+D0264,8,43,3152160,3,1,2,6,Silver,Dr. Shah N.,General Physician,South,Chennai
+D0265,20,42,8339290,1,1,4,6,Silver,Dr. Verma R.,General Physician,North,Dehradun
+D0266,6,41,1368660,3,1,1,5,Silver,Dr. Mehta A.,General Physician,North,Dehradun
+D0267,2,55,4691390,4,3,3,10,Platinum,Dr. Reddy N.,Cardiologist,South,Coimbatore
+D0268,0,53,2141070,4,3,1,8,Gold,Dr. Chopra N.,General Physician,North,Jaipur
+D0269,2,60,2065325,4,4,1,9,Gold,Dr. Kumar C.,Cardiologist,East,Guwahati
+D0270,14,48,5420660,2,2,3,7,Gold,Dr. Rao N.,Oncologist,East,Ranchi
+D0271,16,41,3597530,2,1,2,5,Silver,Dr. Singh E.,General Physician,East,Ranchi
+D0272,6,50,1830370,3,3,1,7,Gold,Dr. Nair B.,Cardiologist,South,Bangalore
+D0273,6,40,2734090,3,1,2,6,Silver,Dr. Patel M.,Cardiologist,North,Dehradun
+D0274,1,45,1636640,4,2,1,7,Gold,Dr. Banerjee E.,Endocrinologist,East,Patna
+D0275,2,62,5783995,4,4,3,11,Platinum,Dr. Rao C.,General Physician,South,Coimbatore
+D0276,19,39,6279760,1,1,4,6,Silver,Dr. Pillai N.,General Physician,South,Kochi
+D0277,2,46,1665460,4,2,1,7,Gold,Dr. Bhat M.,Psychiatrist,North,Jaipur
+D0278,7,50,2276100,3,3,1,7,Gold,Dr. Das E.,General Physician,South,Hyderabad
+D0279,8,44,6069050,3,1,4,8,Gold,Dr. Chopra D.,Gastroenterologist,South,Kochi
+D0280,24,38,6219730,1,1,4,6,Silver,Dr. Reddy P.,General Physician,West,Pune
+D0281,13,61,2701310,2,4,2,8,Gold,Dr. Nair R.,Neurologist,South,Bangalore
+D0282,12,60,2341510,2,4,1,7,Gold,Dr. Nair D.,Neurologist,South,Kochi
+D0283,10,58,2836805,2,4,2,8,Gold,Dr. Das P.,Gastroenterologist,North,Chandigarh
+D0284,1,38,3109560,4,1,2,7,Gold,Dr. Mehta K.,General Physician,West,Ahmedabad
+D0285,37,41,1709465,1,1,1,3,Bronze,Dr. Nair K.,Cardiologist,East,Guwahati
+D0286,3,40,1683850,4,1,1,6,Silver,Dr. Mehta P.,Cardiologist,West,Surat
+D0287,13,46,11561545,2,2,4,8,Gold,Dr. Mishra P.,Oncologist,East,Bhubaneswar
+D0288,23,50,3504560,1,3,2,6,Silver,Dr. Gupta V.,Orthopedic,West,Ahmedabad
+D0289,1,44,9514720,4,1,4,9,Gold,Dr. Banerjee A.,Oncologist,West,Pune
+D0290,22,56,4213685,1,4,3,8,Gold,Dr. Singh A.,Orthopedic,North,Delhi
+D0291,16,49,7000915,2,2,4,8,Gold,Dr. Sharma A.,General Physician,South,Coimbatore
+D0292,18,57,1932950,2,4,1,7,Gold,Dr. Banerjee V.,Cardiologist,East,Kolkata
+D0293,8,57,9373845,3,4,4,11,Platinum,Dr. Nair R.,Cardiologist,East,Patna
+D0294,18,57,5048195,2,4,3,9,Gold,Dr. Verma R.,Neurologist,West,Ahmedabad
+D0295,3,62,2766035,4,4,2,10,Platinum,Dr. Reddy M.,General Physician,South,Chennai
+D0296,1,47,7492940,4,2,4,10,Platinum,Dr. Reddy N.,Endocrinologist,East,Guwahati
+D0297,8,47,1722355,3,2,1,6,Silver,Dr. Das D.,Endocrinologist,East,Bhubaneswar
+D0298,15,42,4970935,2,1,3,6,Silver,Dr. Gupta K.,Cardiologist,East,Bhubaneswar
+D0299,8,43,1792875,3,1,1,5,Silver,Dr. Rao C.,Endocrinologist,North,Lucknow
+D0300,15,56,7803545,2,4,4,10,Platinum,Dr. Singh V.,Dermatologist,South,Coimbatore
+D0301,3,53,4049505,4,3,2,9,Gold,Dr. Das B.,Orthopedic,North,Dehradun
+D0302,3,65,2379375,4,4,1,9,Gold,Dr. Sharma S.,Orthopedic,West,Nagpur
+D0303,0,50,4321060,4,3,3,10,Platinum,Dr. Gupta S.,General Physician,West,Surat
+D0304,3,37,2853540,4,1,2,7,Gold,Dr. Reddy E.,Dermatologist,East,Kolkata
+D0305,22,56,1755235,1,4,1,6,Silver,Dr. Iyer B.,Orthopedic,South,Kochi
+D0306,16,43,4266655,2,1,3,6,Silver,Dr. Singh B.,Psychiatrist,North,Delhi
+D0307,1,47,3244670,4,2,2,8,Gold,Dr. Sharma B.,General Physician,South,Kochi
+D0308,0,45,3393600,4,2,2,8,Gold,Dr. Sharma E.,Cardiologist,West,Nagpur
+D0309,46,47,2238310,1,2,1,4,Silver,Dr. Chopra C.,Dermatologist,East,Guwahati
+D0310,13,49,3688770,2,2,2,6,Silver,Dr. Bhat E.,General Physician,South,Hyderabad
+D0311,30,38,5306810,1,1,3,5,Silver,Dr. Mishra R.,General Physician,East,Bhubaneswar
+D0312,18,45,4018765,2,2,2,6,Silver,Dr. Saxena M.,Cardiologist,South,Kochi
+D0313,11,47,1539480,2,2,1,5,Silver,Dr. Joshi R.,General Physician,West,Surat
+D0314,1,62,2406720,4,4,2,10,Platinum,Dr. Mishra R.,General Physician,South,Kochi
+D0315,0,42,1459680,4,1,1,6,Silver,Dr. Kumar R.,General Physician,South,Hyderabad
+D0316,0,54,9284440,4,3,4,11,Platinum,Dr. Nair N.,Psychiatrist,South,Coimbatore
+D0317,19,52,2830610,1,3,2,6,Silver,Dr. Singh S.,Dermatologist,West,Mumbai
+D0318,57,39,7276505,1,1,4,6,Silver,Dr. Reddy N.,Neurologist,West,Pune
+D0319,2,51,4622345,4,3,3,10,Platinum,Dr. Iyer V.,General Physician,East,Ranchi
+D0320,10,47,1408250,2,2,1,5,Silver,Dr. Saxena A.,Orthopedic,North,Delhi
+D0321,3,51,3873930,4,3,2,9,Gold,Dr. Mehta D.,Psychiatrist,East,Bhubaneswar
+D0322,9,60,5752690,2,4,3,9,Gold,Dr. Iyer A.,General Physician,South,Kochi
+D0323,2,52,1976420,4,3,1,8,Gold,Dr. Singh K.,General Physician,East,Kolkata
+D0324,44,37,2800445,1,1,2,4,Silver,Dr. Mishra B.,General Physician,West,Ahmedabad
+D0325,10,54,4643235,2,3,3,8,Gold,Dr. Joshi S.,General Physician,East,Guwahati
+D0326,0,35,1887950,4,1,1,6,Silver,Dr. Pillai C.,Gastroenterologist,North,Lucknow
+D0327,16,43,2855180,2,1,2,5,Silver,Dr. Gupta S.,General Physician,West,Nagpur
+D0328,15,48,1747940,2,2,1,5,Silver,Dr. Shah M.,Cardiologist,East,Guwahati
+D0329,0,44,3996560,4,1,2,7,Gold,Dr. Pillai C.,Orthopedic,East,Kolkata
+D0330,7,46,19950485,3,2,4,9,Gold,Dr. Saxena M.,Oncologist,West,Ahmedabad
+D0331,38,51,4225855,1,3,3,7,Gold,Dr. Rao R.,Cardiologist,East,Ranchi
+D0332,31,57,4411335,1,4,3,8,Gold,Dr. Iyer V.,General Physician,North,Lucknow
+D0333,4,52,5272680,3,3,3,9,Gold,Dr. Gupta N.,General Physician,South,Coimbatore
+D0334,44,58,11242185,1,4,4,9,Gold,Dr. Verma R.,Oncologist,South,Coimbatore
+D0335,41,44,4311665,1,1,3,5,Silver,Dr. Pillai P.,Psychiatrist,North,Jaipur
+D0336,4,42,2595910,3,1,2,6,Silver,Dr. Gupta B.,Orthopedic,East,Guwahati
+D0337,9,51,4165775,2,3,3,8,Gold,Dr. Verma R.,General Physician,North,Lucknow
+D0338,18,51,4831445,2,3,3,8,Gold,Dr. Pillai A.,General Physician,East,Ranchi
+D0339,53,54,4612915,1,3,3,7,Gold,Dr. Patel N.,Neurologist,East,Ranchi
+D0340,27,57,9536470,1,4,4,9,Gold,Dr. Nair V.,Gastroenterologist,West,Ahmedabad
+D0341,35,64,15281855,1,4,4,9,Gold,Dr. Nair A.,Pulmonologist,West,Nagpur
+D0342,35,35,2871725,1,1,2,4,Silver,Dr. Rao R.,General Physician,West,Nagpur
+D0343,10,50,2168135,2,3,1,6,Silver,Dr. Bhat A.,Psychiatrist,West,Nagpur
+D0344,8,44,4827215,3,1,3,7,Gold,Dr. Das S.,Orthopedic,West,Pune
+D0345,13,59,6057575,2,4,4,10,Platinum,Dr. Verma B.,Oncologist,East,Guwahati
+D0346,13,53,3692710,2,3,2,7,Gold,Dr. Mishra K.,General Physician,North,Chandigarh
+D0347,8,41,3333750,3,1,2,6,Silver,Dr. Pillai M.,Orthopedic,North,Delhi
+D0348,7,47,4725290,3,2,3,8,Gold,Dr. Joshi P.,Dermatologist,South,Kochi
+D0349,6,52,2536005,3,3,2,8,Gold,Dr. Kumar S.,Gastroenterologist,South,Coimbatore
+D0350,0,47,4766060,4,2,3,9,Gold,Dr. Sharma M.,Oncologist,East,Kolkata
+D0351,6,45,5357460,3,2,3,8,Gold,Dr. Iyer E.,Gastroenterologist,South,Chennai
+D0352,14,47,2940155,2,2,2,6,Silver,Dr. Rao V.,Pulmonologist,North,Jaipur
+D0353,25,49,3830355,1,2,2,5,Silver,Dr. Mishra B.,Pulmonologist,South,Kochi
+D0354,10,52,2374225,2,3,1,6,Silver,Dr. Joshi B.,Neurologist,South,Coimbatore
+D0355,24,54,4016575,1,3,2,6,Silver,Dr. Kumar K.,General Physician,East,Patna
+D0356,21,45,4629475,1,2,3,6,Silver,Dr. Reddy P.,Oncologist,West,Ahmedabad
+D0357,10,44,5147720,2,1,3,6,Silver,Dr. Bhat R.,Pulmonologist,North,Dehradun
+D0358,4,51,6118750,3,3,4,10,Platinum,Dr. Iyer M.,Cardiologist,East,Patna
+D0359,11,50,1893180,2,3,1,6,Silver,Dr. Sharma S.,Neurologist,West,Pune
+D0360,4,42,3612950,3,1,2,6,Silver,Dr. Patel D.,General Physician,West,Pune
+D0361,5,35,2357420,3,1,1,5,Silver,Dr. Iyer K.,Cardiologist,East,Guwahati
+D0362,37,50,5697350,1,3,3,7,Gold,Dr. Mishra B.,Gastroenterologist,South,Kochi
+D0363,1,55,3977450,4,3,2,9,Gold,Dr. Chopra P.,Cardiologist,North,Dehradun
+D0364,3,38,3404425,4,1,2,7,Gold,Dr. Pillai P.,Orthopedic,West,Nagpur
+D0365,1,60,8168680,4,4,4,12,Platinum,Dr. Pillai K.,Cardiologist,South,Hyderabad
+D0366,9,54,3651580,2,3,2,7,Gold,Dr. Bhat V.,Pulmonologist,East,Ranchi
+D0367,27,48,1767490,1,2,1,4,Silver,Dr. Saxena R.,Neurologist,South,Bangalore
+D0368,20,54,3897790,1,3,2,6,Silver,Dr. Sharma V.,Pulmonologist,North,Jaipur
+D0369,35,40,4473915,1,1,3,5,Silver,Dr. Gupta K.,Oncologist,South,Bangalore
+D0370,3,56,6980350,4,4,4,12,Platinum,Dr. Bhat E.,Orthopedic,South,Hyderabad
+D0371,3,47,3328330,4,2,2,8,Gold,Dr. Verma P.,Orthopedic,North,Jaipur
+D0372,0,53,3635800,4,3,2,9,Gold,Dr. Mehta B.,General Physician,West,Mumbai
+D0373,0,46,5524950,4,2,3,9,Gold,Dr. Patel N.,Orthopedic,North,Lucknow
+D0374,2,52,10220860,4,3,4,11,Platinum,Dr. Das K.,Gastroenterologist,West,Surat
+D0375,24,33,3339965,1,1,2,4,Silver,Dr. Kumar P.,Gastroenterologist,South,Kochi
+D0376,4,49,4778330,3,2,3,8,Gold,Dr. Reddy N.,Neurologist,North,Lucknow
+D0377,3,58,5294105,4,4,3,11,Platinum,Dr. Nair E.,General Physician,West,Ahmedabad
+D0378,6,44,3701020,3,1,2,6,Silver,Dr. Pillai D.,Neurologist,West,Nagpur
+D0379,24,47,7250445,1,2,4,7,Gold,Dr. Joshi A.,Psychiatrist,South,Bangalore
+D0380,25,63,4207410,1,4,3,8,Gold,Dr. Mishra A.,Cardiologist,East,Bhubaneswar
+D0381,0,52,2217690,4,3,1,8,Gold,Dr. Iyer N.,Cardiologist,South,Hyderabad
+D0382,4,51,9763380,3,3,4,10,Platinum,Dr. Shah R.,Cardiologist,North,Dehradun
+D0383,11,55,13914130,2,3,4,9,Gold,Dr. Joshi M.,Pulmonologist,North,Chandigarh
+D0384,17,48,3387940,2,2,2,6,Silver,Dr. Shah B.,General Physician,West,Ahmedabad
+D0385,3,40,8660055,4,1,4,9,Gold,Dr. Pillai K.,Oncologist,South,Bangalore
+D0386,27,49,4617380,1,2,3,6,Silver,Dr. Gupta S.,General Physician,South,Kochi
+D0387,18,52,1818435,2,3,1,6,Silver,Dr. Reddy V.,Cardiologist,West,Nagpur
+D0388,30,39,7073145,1,1,4,6,Silver,Dr. Gupta A.,General Physician,South,Hyderabad
+D0389,2,54,4657915,4,3,3,10,Platinum,Dr. Kumar C.,Endocrinologist,East,Guwahati
+D0390,28,39,1874920,1,1,1,3,Bronze,Dr. Nair M.,Cardiologist,North,Delhi
+D0391,47,49,4076450,1,2,2,5,Silver,Dr. Reddy D.,Endocrinologist,West,Mumbai
+D0392,23,46,2308770,1,2,1,4,Silver,Dr. Patel N.,Cardiologist,East,Patna
+D0393,14,59,6717595,2,4,4,10,Platinum,Dr. Sharma M.,Gastroenterologist,North,Lucknow
+D0394,8,65,2748875,3,4,2,9,Gold,Dr. Verma C.,General Physician,East,Patna
+D0395,2,53,6730080,4,3,4,11,Platinum,Dr. Bhat P.,Pulmonologist,North,Dehradun
+D0396,13,46,3728460,2,2,2,6,Silver,Dr. Banerjee D.,Cardiologist,East,Kolkata
+D0397,3,45,4442015,4,2,3,9,Gold,Dr. Shah P.,Dermatologist,North,Chandigarh
+D0398,19,45,6719910,1,2,4,7,Gold,Dr. Mehta A.,Neurologist,West,Surat
+D0399,12,52,5112940,2,3,3,8,Gold,Dr. Kumar D.,General Physician,East,Ranchi
+D0400,8,47,1801790,3,2,1,6,Silver,Dr. Shah M.,Endocrinologist,South,Hyderabad
+D0401,6,45,9882575,3,2,4,9,Gold,Dr. Iyer R.,Oncologist,West,Pune
+D0402,0,49,2041255,4,2,1,7,Gold,Dr. Gupta N.,Psychiatrist,South,Coimbatore
+D0403,28,52,2454130,1,3,2,6,Silver,Dr. Sharma K.,Cardiologist,North,Delhi
+D0404,26,51,7902735,1,3,4,8,Gold,Dr. Sharma C.,General Physician,South,Chennai
+D0405,23,58,2471885,1,4,2,7,Gold,Dr. Chopra R.,Dermatologist,South,Bangalore
+D0406,9,48,8563750,2,2,4,8,Gold,Dr. Mishra S.,General Physician,North,Jaipur
+D0407,1,54,3272590,4,3,2,9,Gold,Dr. Shah C.,Orthopedic,West,Pune
+D0408,15,41,2781650,2,1,2,5,Silver,Dr. Shah M.,Orthopedic,East,Bhubaneswar
+D0409,2,53,3946725,4,3,2,9,Gold,Dr. Mishra C.,Pulmonologist,North,Lucknow
+D0410,63,35,1309880,1,1,1,3,Bronze,Dr. Joshi N.,Neurologist,West,Mumbai
+D0411,7,46,2385525,3,2,1,6,Silver,Dr. Kumar V.,Neurologist,North,Jaipur
+D0412,0,60,2188680,4,4,1,9,Gold,Dr. Mishra M.,General Physician,North,Delhi
+D0413,1,52,1718190,4,3,1,8,Gold,Dr. Verma B.,General Physician,West,Nagpur
+D0414,9,59,5739715,2,4,3,9,Gold,Dr. Joshi C.,Cardiologist,North,Jaipur
+D0415,10,51,4146895,2,3,3,8,Gold,Dr. Saxena R.,Orthopedic,East,Patna
+D0416,2,53,2111110,4,3,1,8,Gold,Dr. Patel B.,General Physician,East,Kolkata
+D0417,12,39,3768275,2,1,2,5,Silver,Dr. Rao D.,Psychiatrist,West,Pune
+D0418,8,43,3094600,3,1,2,6,Silver,Dr. Patel K.,General Physician,North,Delhi
+D0419,4,59,2285595,3,4,1,8,Gold,Dr. Kumar A.,Cardiologist,North,Chandigarh
+D0420,20,47,3691410,1,2,2,5,Silver,Dr. Rao M.,Pulmonologist,South,Chennai
+D0421,1,59,6277370,4,4,4,12,Platinum,Dr. Iyer M.,Gastroenterologist,East,Guwahati
+D0422,2,54,4048960,4,3,2,9,Gold,Dr. Das E.,General Physician,West,Pune
+D0423,9,69,2294605,2,4,1,7,Gold,Dr. Pillai M.,Orthopedic,North,Lucknow
+D0424,13,45,3146150,2,2,2,6,Silver,Dr. Pillai S.,Cardiologist,South,Coimbatore
+D0425,23,42,3321195,1,1,2,4,Silver,Dr. Patel P.,Gastroenterologist,East,Ranchi
+D0426,0,57,4912875,4,4,3,11,Platinum,Dr. Nair C.,Psychiatrist,South,Bangalore
+D0427,0,53,2117040,4,3,1,8,Gold,Dr. Saxena E.,Cardiologist,North,Chandigarh
+D0428,53,39,4082290,1,1,3,5,Silver,Dr. Banerjee N.,Cardiologist,West,Mumbai
+D0429,3,45,1867075,4,2,1,7,Gold,Dr. Singh C.,Endocrinologist,North,Dehradun
+D0430,29,47,7524495,1,2,4,7,Gold,Dr. Bhat E.,Endocrinologist,North,Delhi
+D0431,13,39,3411525,2,1,2,5,Silver,Dr. Chopra C.,Endocrinologist,East,Guwahati
+D0432,4,60,2387070,3,4,2,9,Gold,Dr. Mishra E.,General Physician,East,Kolkata
+D0433,14,46,1413960,2,2,1,5,Silver,Dr. Mishra V.,General Physician,West,Mumbai
+D0434,6,62,5729415,3,4,3,10,Platinum,Dr. Mehta V.,Oncologist,North,Lucknow
+D0435,1,55,13442245,4,3,4,11,Platinum,Dr. Mishra P.,Pulmonologist,East,Ranchi
+D0436,5,44,7151560,3,1,4,8,Gold,Dr. Chopra C.,General Physician,West,Mumbai
+D0437,7,58,5928770,3,4,4,11,Platinum,Dr. Patel N.,Oncologist,North,Lucknow
+D0438,1,44,3395930,4,1,2,7,Gold,Dr. Chopra S.,Orthopedic,North,Jaipur
+D0439,22,56,5030900,1,4,3,8,Gold,Dr. Mishra R.,Neurologist,North,Delhi
+D0440,10,45,4214090,2,2,3,7,Gold,Dr. Sharma M.,Oncologist,West,Ahmedabad
+D0441,35,43,2520995,1,1,2,4,Silver,Dr. Das S.,Gastroenterologist,North,Lucknow
+D0442,28,42,5770185,1,1,3,5,Silver,Dr. Singh S.,Pulmonologist,South,Hyderabad
+D0443,13,49,4876475,2,2,3,7,Gold,Dr. Bhat M.,Dermatologist,South,Coimbatore
+D0444,13,57,4650110,2,4,3,9,Gold,Dr. Shah B.,Neurologist,West,Surat
+D0445,13,46,1670260,2,2,1,5,Silver,Dr. Rao S.,Psychiatrist,North,Dehradun
+D0446,25,49,2032595,1,2,1,4,Silver,Dr. Mehta S.,Cardiologist,North,Chandigarh
+D0447,2,61,5739000,4,4,3,11,Platinum,Dr. Joshi S.,Oncologist,West,Pune
+D0448,8,53,2332550,3,3,1,7,Gold,Dr. Chopra M.,Pulmonologist,South,Bangalore
+D0449,15,52,3521280,2,3,2,7,Gold,Dr. Das S.,Orthopedic,North,Dehradun
+D0450,0,56,2148240,4,4,1,9,Gold,Dr. Kumar N.,General Physician,East,Bhubaneswar
+D0451,3,53,3580305,4,3,2,9,Gold,Dr. Reddy D.,Orthopedic,South,Hyderabad
+D0452,0,70,5219885,4,4,3,11,Platinum,Dr. Mehta R.,Orthopedic,West,Pune
+D0453,21,44,5374450,1,1,3,5,Silver,Dr. Nair P.,Gastroenterologist,West,Surat
+D0454,5,43,2860690,3,1,2,6,Silver,Dr. Nair K.,General Physician,North,Chandigarh
+D0455,26,48,1969805,1,2,1,4,Silver,Dr. Gupta B.,Gastroenterologist,East,Ranchi
+D0456,3,44,15244025,4,1,4,9,Gold,Dr. Verma E.,Pulmonologist,East,Bhubaneswar
+D0457,0,56,9770600,4,4,4,12,Platinum,Dr. Saxena M.,Endocrinologist,South,Chennai
+D0458,9,56,4682310,2,4,3,9,Gold,Dr. Pillai D.,General Physician,East,Guwahati
+D0459,5,46,1798765,3,2,1,6,Silver,Dr. Sharma S.,Gastroenterologist,West,Mumbai
+D0460,1,53,2722045,4,3,2,9,Gold,Dr. Kumar M.,Neurologist,North,Lucknow
+D0461,26,50,6503250,1,3,4,8,Gold,Dr. Banerjee R.,Cardiologist,West,Pune
+D0462,1,49,2248430,4,2,1,7,Gold,Dr. Iyer D.,Gastroenterologist,West,Surat
+D0463,4,59,5333000,3,4,3,10,Platinum,Dr. Sharma R.,Cardiologist,South,Kochi
+D0464,4,53,2286250,3,3,1,7,Gold,Dr. Mehta P.,General Physician,South,Bangalore
+D0465,11,44,1777140,2,1,1,4,Silver,Dr. Kumar M.,Psychiatrist,North,Dehradun
+D0466,26,44,10487070,1,1,4,6,Silver,Dr. Sharma E.,Oncologist,East,Guwahati
+D0467,8,54,6989595,3,3,4,10,Platinum,Dr. Kumar P.,Pulmonologist,East,Kolkata
+D0468,13,45,7190105,2,2,4,8,Gold,Dr. Mehta P.,Cardiologist,North,Jaipur
+D0469,9,58,5083330,2,4,3,9,Gold,Dr. Nair V.,Orthopedic,South,Hyderabad
+D0470,6,48,10298190,3,2,4,9,Gold,Dr. Shah S.,Neurologist,East,Bhubaneswar
+D0471,2,55,1926030,4,4,1,9,Gold,Dr. Mehta S.,Psychiatrist,East,Patna
+D0472,5,57,4929930,3,4,3,10,Platinum,Dr. Kumar C.,Psychiatrist,South,Kochi
+D0473,23,41,1400290,1,1,1,3,Bronze,Dr. Kumar A.,General Physician,North,Jaipur
+D0474,7,43,12363720,3,1,4,8,Gold,Dr. Saxena E.,Pulmonologist,North,Lucknow
+D0475,38,43,9062065,1,1,4,6,Silver,Dr. Verma E.,Dermatologist,North,Jaipur
+D0476,2,49,2504705,4,2,2,8,Gold,Dr. Singh V.,Dermatologist,East,Guwahati
+D0477,19,60,2509720,1,4,2,7,Gold,Dr. Gupta R.,Cardiologist,North,Lucknow
+D0478,0,57,4888525,4,4,3,11,Platinum,Dr. Mishra B.,Pulmonologist,East,Bhubaneswar
+D0479,12,50,4660735,2,3,3,8,Gold,Dr. Banerjee V.,Cardiologist,East,Guwahati
+D0480,4,31,1196230,3,1,1,5,Silver,Dr. Das N.,General Physician,South,Hyderabad
+D0481,22,54,4835700,1,3,3,7,Gold,Dr. Gupta P.,Oncologist,West,Surat
+D0482,13,60,12193845,2,4,4,10,Platinum,Dr. Das K.,Gastroenterologist,East,Guwahati
+D0483,53,53,5279030,1,3,3,7,Gold,Dr. Das B.,General Physician,West,Mumbai
+D0484,2,38,3968845,4,1,2,7,Gold,Dr. Joshi B.,Dermatologist,East,Guwahati
+D0485,7,51,4387245,3,3,3,9,Gold,Dr. Saxena R.,Cardiologist,East,Kolkata
+D0486,3,56,1969100,4,4,1,9,Gold,Dr. Iyer A.,Endocrinologist,West,Nagpur
+D0487,3,57,2409255,4,4,2,10,Platinum,Dr. Verma B.,General Physician,South,Kochi
+D0488,23,46,4471840,1,2,3,6,Silver,Dr. Kumar A.,Cardiologist,North,Lucknow
+D0489,3,37,3745375,4,1,2,7,Gold,Dr. Mehta R.,Oncologist,South,Kochi
+D0490,7,47,4804135,3,2,3,8,Gold,Dr. Nair V.,Oncologist,South,Chennai
+D0491,4,52,7921700,3,3,4,10,Platinum,Dr. Verma S.,Orthopedic,West,Mumbai
+D0492,39,52,1894050,1,3,1,5,Silver,Dr. Banerjee C.,Cardiologist,South,Kochi
+D0493,2,39,1250290,4,1,1,6,Silver,Dr. Chopra M.,Cardiologist,South,Chennai
+D0494,25,50,4415930,1,3,3,7,Gold,Dr. Singh C.,General Physician,South,Hyderabad
+D0495,10,56,1963775,2,4,1,7,Gold,Dr. Pillai S.,Orthopedic,East,Ranchi
+D0496,30,47,1967750,1,2,1,4,Silver,Dr. Gupta P.,Neurologist,South,Chennai
+D0497,4,54,4857075,3,3,3,9,Gold,Dr. Bhat A.,Orthopedic,West,Mumbai
+D0498,4,45,7770810,3,2,4,9,Gold,Dr. Mehta C.,General Physician,North,Delhi
+D0499,31,38,13921570,1,1,4,6,Silver,Dr. Pillai A.,Oncologist,West,Ahmedabad
+D0500,5,47,1694650,3,2,1,6,Silver,Dr. Das P.,Cardiologist,West,Surat
